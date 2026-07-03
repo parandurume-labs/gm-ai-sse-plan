@@ -80,6 +80,8 @@
   .card .icon { font-size: 32px; margin-bottom: 10px; }
   .card h3 { font-size: 21px; font-weight: 700; margin-bottom: 6px; color: #fff; }
   .card p { font-size: 18px; color: var(--text-muted); line-height: 1.6; word-break: keep-all; }
+  .card .shot-frame { width: 100%; height: 200px; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,0.25); border-radius: 10px; margin-bottom: 12px; border: 1px solid rgba(255,255,255,0.1); overflow: hidden; }
+  .card .shot { width: 100%; height: 100%; object-fit: contain; }
 
   .stat-row { display: flex; gap: 16px; width: 100%; max-width: 100%; margin-bottom: 20px; }
   .stat { flex: 1; text-align: center; padding: 20px; background: rgba(255,255,255,0.03); border-radius: 12px; border: 1px solid rgba(255,255,255,0.06); }
@@ -181,6 +183,21 @@
     .slide-counter { font-size: 12px; bottom: 28px; left: 20px; }
     .nav { bottom: 22px; right: 20px; }
   }
+
+  /* Print — each slide becomes one PDF page via browser Print (Ctrl/Cmd+P) */
+  @media print {
+    @page { size: 1280px 720px; margin: 0; }
+    html, body { overflow: visible; height: auto; }
+    .nav, .progress, .slide-counter { display: none !important; }
+    .deck { position: static; width: auto; height: auto; }
+    .slide {
+      position: relative; inset: auto;
+      opacity: 1 !important; transform: none !important; pointer-events: auto;
+      width: 1280px; height: 720px;
+      page-break-after: always; break-after: page;
+      overflow: hidden;
+    }
+  }
 </style>
 </head>
 <body>
@@ -190,13 +207,123 @@
   <!-- 1: Cover -->
   <div class="slide slide-cover active" data-index="0">
     <div class="badge">GM Open Governance 2026</div>
-    <h1>광명시 인공지능 기반 <br>사회연대경제 대전환</h1>
-    <p class="subtitle">AI × 오픈소스 × CWB — 세계적 선도도시로</p>
+    <h1>보편적 접근의 시대,<br>격차는 <span class="accent">활용</span>에서 갈립니다</h1>
+    <p class="subtitle">광명시 인공지능 기반 사회연대경제 대전환 — AI × 오픈소스 × CWB</p>
     <p class="meta">2026년 3월</p>
   </div>
 
-  <!-- 2: AI Skill Disruption -->
+  <!-- 2: The Pivot — AI capability is escalating fast, and reaching everyone -->
   <div class="slide slide-dark" data-index="1">
+    <h2>이번 달에도, <span class="accent">AI는 더 강력해지고 더 가까워졌습니다</span></h2>
+    <p class="lead">Fable 같은 최상위 에이전트의 압도적 성능 향상, Hermes 같은 오픈 모델의 빠른 확산 — 두 흐름이 겹치며 접근 장벽이 무너지는 속도가 달라졌습니다</p>
+    <div class="content-grid cols-3">
+      <div class="card">
+        <div class="icon">🚀</div>
+        <h3>Fable — 정점의 역량, 도구로 내려오다</h3>
+        <p>클로드 기반 최상위 자율 에이전트의 성능이 기하급수적으로 향상 — 유료 서비스지만 5인 조직도 구독료 수준으로 접근 가능</p>
+      </div>
+      <div class="card">
+        <div class="icon">🧬</div>
+        <h3>Hermes — 오픈 모델의 급부상</h3>
+        <p>최상위권 성능의 모델이 오픈소스로 공개 — 라이선스 비용 없이 누구나 커스터마이즈 가능</p>
+      </div>
+      <div class="card">
+        <div class="icon">🌍</div>
+        <h3>공통점: 접근 장벽의 붕괴</h3>
+        <p>과거엔 대기업·정부만 쓰던 역량이 이제는 구독료·오픈소스로, 개인과 5인 사회적기업도 동일 선상에서 사용</p>
+      </div>
+    </div>
+    <div class="highlight-box">
+      <p>🔑 인공지능 혁명의 진짜 특징: <strong style="color:var(--green)">역량은 기하급수적으로 강해지는데, 접근 비용은 계속 낮아지는 이중 가속</strong>이 지금 벌어지고 있습니다</p>
+    </div>
+  </div>
+
+  <!-- 1.5: Hermes 실증사례 — 5인 예비사회적기업이 실제로 쓰는 자율 에이전트 -->
+  <div class="slide slide-warm" data-index="2">
+    <h2>광명 현장의 <span class="accent">실증사례</span>: 자율 에이전트가 이미 일하고 있습니다</h2>
+    <p class="lead">광명시 창업기업지원센터 입주 예비사회적기업이 Hermes 에이전트로 콘텐츠 제작부터 배포까지 처리한 실제 사례</p>
+    <div class="content-grid cols-3">
+      <div class="card">
+        <div class="shot-frame"><img class="shot" src="Hermes-01.png" alt="Hermes 사례 1 — 뉴스 포스트 수정 요청 화면"></div>
+        <div class="icon">✍️</div>
+        <h3>사례 1 — 요청 한 줄로 뉴스 수정</h3>
+        <p>"SEO 반영, 예비사회적기업 강조, CWB 정책 성과로 표시해줘" — Hermes가 이미지 분석 후 국·영문 페이지를 직접 수정</p>
+      </div>
+      <div class="card">
+        <div class="shot-frame"><img class="shot" src="Hermes-02.png" alt="Hermes 사례 2 — 텔레그램 지시 화면"></div>
+        <div class="icon">📲</div>
+        <h3>사례 2 — 텔레그램으로 지시</h3>
+        <p>사무실 밖에서 텔레그램 메시지 한 통으로 "어제 뉴스를 MS Teams에 공유해줘" 요청 → 즉시 처리</p>
+      </div>
+      <div class="card">
+        <div class="shot-frame"><img class="shot" src="Hermes-03.png" alt="Hermes 사례 3 — MS Teams 게시 결과 화면"></div>
+        <div class="icon">🔗</div>
+        <h3>사례 3 — 플랫폼 넘나드는 실행</h3>
+        <p>에이전트가 직접 MS Teams 단체 채팅에 링크·요약·이미지까지 포함해 게시 완료</p>
+      </div>
+    </div>
+    <div class="highlight-box">
+      <p>🎯 5인 미만 예비사회적기업도 <strong style="color:var(--green)">조직의 커뮤니케이션팀 없이</strong> 콘텐츠 제작·검증·배포를 하루 안에 끝냅니다 — 이것이 "보편적 접근"의 실체입니다</p>
+    </div>
+  </div>
+
+  <!-- 2.5: The New Inequality -->
+  <div class="slide slide-deep" data-index="3">
+    <h2>그런데 <span class="accent">아무나 누리지 못하는</span> 이유</h2>
+    <p class="lead">자원은 보편화됐지만, 그것을 실제로 써서 성과를 만드는 역량은 여전히 소수에게 머뭅니다</p>
+    <div class="content-grid cols-2">
+      <div class="card">
+        <div class="icon">📉</div>
+        <h3>과거의 격차: 접근 불평등</h3>
+        <p>
+        비쌌던 소프트웨어·전문인력·인프라<br>
+        · 돈 있는 조직만 디지털 전환<br>
+        · 격차의 원인 = <strong style="color:var(--highlight)">자원 자체의 희소성</strong>
+        </p>
+      </div>
+      <div class="card">
+        <div class="icon">🎯</div>
+        <h3>지금의 격차: 활용 불평등</h3>
+        <p>
+        자원은 공짜에 가까운데, 쓸 줄 아는 사람만 이득<br>
+        · 도구는 열렸지만 <strong style="color:var(--green)">활용법을 아는 통로</strong>가 없는 시민 다수<br>
+        · 격차의 원인 = <strong style="color:var(--blue)">활용 역량과 신뢰의 부재</strong>
+        </p>
+      </div>
+    </div>
+    <div class="highlight-box">
+      <p>💡 이 격차는 오히려 <strong style="color:var(--green)">해소 가능한 격차</strong>입니다 — 인프라 투자가 아니라, 사람이 사람에게 전하는 신뢰의 문제이기 때문입니다</p>
+    </div>
+  </div>
+
+  <!-- 2.6: Gwangmyeong's Answer -->
+  <div class="slide slide-accent" data-index="4">
+    <h2>광명의 답: <span class="accent">활용 격차</span>를 지역 자산으로 해소</h2>
+    <p class="lead">AI 도슨트가 활용을 확산시키고, 오픈소스·CWB가 그 성과를 지역에 붙잡아 둡니다</p>
+    <div class="content-grid cols-3">
+      <div class="card">
+        <div class="icon">🗣️</div>
+        <h3>AI 도슨트</h3>
+        <p>보편화된 AI를 이웃의 언어로 통역, 활용 격차를 현장에서 직접 좁힘</p>
+      </div>
+      <div class="card">
+        <div class="icon">🔓</div>
+        <h3>오픈소스 표준화</h3>
+        <p>광명이 검증한 활용법을 코드로 박제 — 개인 역량을 지역 공공재로 전환</p>
+      </div>
+      <div class="card">
+        <div class="icon">💰</div>
+        <h3>CWB 자산화</h3>
+        <p>활용에서 나온 성과·수익을 지역 안에 순환시켜 격차 해소를 지속가능하게</p>
+      </div>
+    </div>
+    <div class="highlight-box">
+      <p>🎯 접근 불평등이 사라진 시대의 진짜 승부처는 <strong style="color:var(--green)">"누가 먼저, 더 두텁게 활용 격차를 좁히는가"</strong>입니다</p>
+    </div>
+  </div>
+
+  <!-- 3: AI Skill Disruption -->
+  <div class="slide slide-dark" data-index="5">
     <h2>AI 스킬 패키지가 <span class="accent">모든 것</span>을 바꿉니다</h2>
     <p class="lead">5인 사회적기업이 50인 조직처럼 운영됩니다 — 지금, 이 순간</p>
     <div class="disruption">
@@ -239,7 +366,7 @@
   </div>
 
   <!-- 3: CWB + Open Source -->
-  <div class="slide slide-accent" data-index="2">
+  <div class="slide slide-accent" data-index="6">
     <h2>지역공동체 자산화(<span class="accent">CWB</span>) × 오픈소스</h2>
     <p class="lead">14개 앵커 기관 CWB 협약 체결 — 오픈소스가 디지털 실현 수단</p>
     <div class="content-grid cols-3">
@@ -265,7 +392,7 @@
   </div>
 
   <!-- 4: Double Circulation -->
-  <div class="slide slide-dark" data-index="3">
+  <div class="slide slide-dark" data-index="7">
     <h2>이중 순환(<span class="accent">Double Circulation</span>)</h2>
     <p class="lead">코드는 글로벌로, 수익은 지역으로</p>
     <div class="diagram">
@@ -302,7 +429,7 @@
   </div>
 
   <!-- 5: AI Agent Skills -->
-  <div class="slide slide-warm" data-index="4">
+  <div class="slide slide-warm" data-index="8">
     <h2><span class="accent">AI 에이전트 스킬</span> 아키텍처</h2>
     <p class="lead">레고처럼 조합하는 AI 스킬 — 사회적기업의 디지털 참모</p>
     <div class="content-grid cols-4">
@@ -330,7 +457,7 @@
   </div>
 
   <!-- 6: AI Docent -->
-  <div class="slide slide-deep" data-index="5">
+  <div class="slide slide-deep" data-index="9">
     <h2><span class="accent">AI 도슨트</span>: 시민 디지털 길잡이</h2>
     <p class="lead">마을을 사랑하는 시민이라면 누구나 AI 도슨트가 될 수 있습니다</p>
     <div class="content-grid cols-3">
@@ -355,8 +482,66 @@
     </div>
   </div>
 
+  <!-- 6.5: 다세대 전략 — 도슨트 × 청년 개발자 -->
+  <div class="slide slide-warm" data-index="10">
+    <h2><span class="accent">다세대 전략</span>: 도슨트와 청년의 역할 분업</h2>
+    <p class="lead">가르치는 은퇴 세대, 만드는 청년 세대 — 서로가 서로를 필요로 하는 구조</p>
+    <div class="content-grid cols-2">
+      <div class="card">
+        <div class="icon">🧓</div>
+        <h3>AI 도슨트 — 확산 담당</h3>
+        <p>
+        은퇴자·경력단절 여성이 AI 활용법을 배워 <strong style="color:var(--blue)">이웃에게 전파</strong><br>
+        · 인생 경험 + AI 리터러시 = 신뢰받는 전달자<br>
+        · 청년이 만든 오픈소스 도구를 현장에서 검증·개선 요청
+        </p>
+      </div>
+      <div class="card">
+        <div class="icon">🧑‍💻</div>
+        <h3>청년 개발자 — 제작 담당</h3>
+        <p>
+        도슨트가 쓰기 쉬운 <strong style="color:var(--green)">오픈소스 프로젝트를 발굴·개발·유지보수</strong><br>
+        · 소비자가 아닌 시민 생산자로 전환<br>
+        · 실사용 피드백(도슨트) ↔ 즉시 반영(청년) 순환 구조
+        </p>
+      </div>
+    </div>
+    <div class="highlight-box">
+      <p>🔗 도슨트 없이는 청년의 코드가 확산되지 못하고, 청년 없이는 도슨트가 쓸 도구가 없습니다 — <strong style="color:var(--green)">서로가 서로의 존재 이유</strong></p>
+    </div>
+  </div>
+
+  <!-- 6.6: 왜 청년 참여인가 — 사회적 의제 -->
+  <div class="slide slide-deep" data-index="11">
+    <h2>왜 <span class="accent">청년 참여</span>가 지역 정책의 핵심인가</h2>
+    <p class="lead">기회박탈감은 고립과 극단화로, 사회연대경제 참여는 시민성 회복으로 이어집니다</p>
+    <div class="content-grid cols-2">
+      <div class="card">
+        <div class="icon">⚠️</div>
+        <h3>방치했을 때의 위험</h3>
+        <p>
+        기회에서 소외된 청년의 <strong style="color:var(--highlight)">상실감</strong>은 온라인 극단주의 콘텐츠가 파고드는 자리가 됩니다<br>
+        · 개인의 좌절이 아닌 <strong>사회 전체의 잠재 위험 요인</strong><br>
+        · 방치는 청년 문제와 사회 갈등을 동시에 키움
+        </p>
+      </div>
+      <div class="card">
+        <div class="icon">🌱</div>
+        <h3>사회연대경제가 주는 대안</h3>
+        <p>
+        오픈소스 개발·CWB 순환·지역 문제 해결에 <strong style="color:var(--green)">직접 기여하는 경험</strong><br>
+        · "쓸모없다"는 상실감 → "내가 만들었다"는 효능감<br>
+        · 동료 시민과의 협업이 고립을 대체
+        </p>
+      </div>
+    </div>
+    <div class="highlight-box">
+      <p>🔑 청년 실업 대책이자 포용적 AI 사회 전략이자, <strong style="color:var(--green)">건강한 민주시민 형성 정책</strong> — 광명이 하나로 풉니다</p>
+    </div>
+  </div>
+
   <!-- 7: 작은도서관 -->
-  <div class="slide slide-accent" data-index="6">
+  <div class="slide slide-accent" data-index="12">
     <h2><span class="accent">45개 작은도서관</span> → 디지털 커먼즈</h2>
     <p class="lead">지식의 저장소에서, 시민이 공공 서비스를 만드는 협력 거점으로</p>
     <div class="content-grid cols-3">
@@ -382,7 +567,7 @@
   </div>
 
   <!-- 8: Use Cases -->
-  <div class="slide slide-warm" data-index="7">
+  <div class="slide slide-warm" data-index="13">
     <h2>광명시 <span class="accent">핵심 적용</span></h2>
     <p class="lead">시민이 즉시 체감하는 변화</p>
     <div class="content-grid cols-2">
@@ -410,7 +595,7 @@
   </div>
 
   <!-- 10: Governance -->
-  <div class="slide slide-accent" data-index="8">
+  <div class="slide slide-accent" data-index="14">
     <h2>민관 <span class="accent">상설 거버넌스</span></h2>
     <p class="lead">일회성 사업이 아닌, 상시 운영 체계</p>
     <div class="content-grid cols-2">
@@ -441,13 +626,13 @@
   </div>
 
   <!-- 11: UN Global AI Hub -->
-  <div class="slide slide-deep" data-index="9">
-    <h2><span class="accent">UN 글로벌 AI 허브</span>와 광명</h2>
-    <p class="lead">6개 UN 기구 AI 기능 한국 유치 합의 — 광명이 실증 파트너가 됩니다</p>
+  <div class="slide slide-deep" data-index="15">
+    <h2><span class="accent">글로벌 AI 허브</span>와 광명</h2>
+    <p class="lead">UN 9개 기구 + 5개 다자개발은행, 총 14개 국제기구 한국 유치 합의 — 광명이 실증 파트너가 됩니다</p>
     <div class="stat-row">
       <div class="stat">
-        <div class="number blue">6개</div>
-        <div class="label">UN 기구 유치 합의</div>
+        <div class="number blue">14개</div>
+        <div class="label">국제기구 유치 합의</div>
       </div>
       <div class="stat">
         <div class="number green">ILO</div>
@@ -467,9 +652,9 @@
         <div class="icon">🌐</div>
         <h3>왜 광명인가?</h3>
         <p>
-        UN이 필요한 것: <strong style="color:var(--green)">AI가 약자를 위해 작동하는 실증</strong><br>
-        · ILO — 취약계층 일자리 매칭<br>
-        · WHO — 복지 사각지대 발굴<br>
+        국제기구가 필요한 것: <strong style="color:var(--green)">AI가 약자를 위해 작동하는 실증</strong><br>
+        · UN 9개 기구(ILO·IOM·ITU·UNDP·UNEP·UNHCR·UNICEF·WFP·WHO) — 노동·이주·보건·난민<br>
+        · 세계은행 등 5개 다자개발은행(WB·ADB·IDB·EBRD·CABEI) — 기후·식량·일자리 금융<br>
         · 14개 앵커 CWB = "AI for Good" 실현
         </p>
       </div>
@@ -478,8 +663,8 @@
         <h3>국가 전략 정렬</h3>
         <p>
         <strong style="color:var(--orange)">1단계</strong> 블랙록 투자 유치 ✅<br>
-        <strong style="color:var(--blue)">2단계</strong> UN 비전 선포 ✅<br>
-        <strong style="color:var(--green)">3단계</strong> UN 캠퍼스 유치 ← 진행 중
+        <strong style="color:var(--blue)">2단계</strong> 글로벌 AI 허브 비전 선포 ✅<br>
+        <strong style="color:var(--green)">3단계</strong> 국제기구 캠퍼스 유치 ← 진행 중
         </p>
       </div>
     </div>
@@ -488,8 +673,53 @@
     </div>
   </div>
 
-  <!-- 12: Roadmap -->
-  <div class="slide slide-dark" data-index="10">
+  <!-- 12.5: Global AI Hub readiness -->
+  <div class="slide slide-accent" data-index="16">
+    <h2><span class="accent">경쟁 도시</span> 속 광명의 승부수</h2>
+    <p class="lead">전국 지자체가 글로벌 AI 허브 유치에 뛰어든 지금 — 인프라가 아닌 실증 콘텐츠와 사람으로 승부합니다</p>
+    <div class="stat-row">
+      <div class="stat">
+        <div class="number blue">14개</div>
+        <div class="label">기구별 맞춤 실증 사례</div>
+      </div>
+      <div class="stat">
+        <div class="number green">청년 인턴</div>
+        <div class="label">상시 대응 인력풀</div>
+      </div>
+      <div class="stat">
+        <div class="number orange">즉시 시연</div>
+        <div class="label">사전 패키징된 파일럿</div>
+      </div>
+    </div>
+    <div class="content-grid cols-2">
+      <div class="card">
+        <div class="icon">📦</div>
+        <h3>기구별 콘텐츠 사전 준비</h3>
+        <p>
+        대표단 방문 시 즉석 제작이 아닌 <strong style="color:var(--green)">즉시 시연 가능한 사례</strong>로 승부<br>
+        · ILO — 취약계층 일자리 매칭 파일럿 데이터<br>
+        · WHO — 복지 사각지대 발굴 대시보드<br>
+        · WB·ADB 등 — CWB 기반 지역화폐 임팩트 지표
+        </p>
+      </div>
+      <div class="card">
+        <div class="icon">🧑‍🤝‍🧑</div>
+        <h3>청년 인턴 상시 운영</h3>
+        <p>
+        타 지자체는 유치전이 끝나면 조직이 해체 — 광명은 <strong style="color:var(--blue)">상시 인력 파이프라인</strong>으로 차별화<br>
+        · AI 도슨트 인턴 → 국제기구 실무 통역·응대 훈련<br>
+        · 대학·청년센터 연계 상시 채용 트랙<br>
+        · 유치전 성패와 무관하게 지역 역량으로 축적
+        </p>
+      </div>
+    </div>
+    <div class="highlight-box">
+      <p>🔑 인프라 경쟁에서는 못 이겨도 <strong style="color:var(--green)">"바로 보여줄 수 있는 도시"</strong>에서는 이깁니다</p>
+    </div>
+  </div>
+
+  <!-- 13: Roadmap -->
+  <div class="slide slide-dark" data-index="17">
     <h2>실행 <span class="accent">로드맵</span></h2>
     <p class="lead">이미 시작된 기반 위에, 3단계로 쌓아올립니다</p>
     <div class="timeline">
@@ -506,13 +736,13 @@
       <div class="timeline-item">
         <div class="phase">3단계 · 2028~</div>
         <h3>🌱 글로벌 모델</h3>
-        <p>UN AI 허브 파트너 · 경기도 확산 · 국제 포럼 개최 · 45곳 전체 전환</p>
+        <p>글로벌 AI 허브 파트너 · 경기도 확산 · 국제 포럼 개최 · 45곳 전체 전환</p>
       </div>
     </div>
   </div>
 
   <!-- 12: Impact -->
-  <div class="slide slide-warm" data-index="11">
+  <div class="slide slide-warm" data-index="18">
     <h2>기대 <span class="accent">효과</span></h2>
     <p class="lead">행정 효율 · 시민 역량 · 지역 경제 · 글로벌 위상</p>
     <div class="stat-row">
@@ -553,7 +783,7 @@
   </div>
 
   <!-- 15: Budget — BlackRock model for social finance -->
-  <div class="slide slide-accent" data-index="12">
+  <div class="slide slide-accent" data-index="19">
     <h2>재원: <span class="accent">블랙록 모델</span>을 사회적금융으로</h2>
     <p class="lead">정부가 블랙록 MOU로 글로벌 자본을 이끌었듯,</p>
     <p class="lead">사회연대기금, 임팩트 투자와 협업해 성장 동력을 만듭니다.</p>
@@ -587,7 +817,7 @@
   </div>
 
   <!-- 16: CTA -->
-  <div class="slide slide-cta" data-index="13">
+  <div class="slide slide-cta" data-index="20">
     <h2>광명시가 <span class="accent">표준</span>을 만듭니다</h2>
     <div class="diagram">
       <div class="diagram-node os">🔓 오픈소스</div>
@@ -600,13 +830,13 @@
     </div>
     <p class="quote">
       243개 지자체 중 <strong style="color:var(--green)">롤모델</strong>이 됩니다<br>
-      UN 글로벌 AI 허브의 <strong style="color:var(--blue)">파트너 도시</strong>가 됩니다<br><br>
+      글로벌 AI 허브의 <strong style="color:var(--blue)">파트너 도시</strong>가 됩니다<br><br>
       <span style="font-size:22px;opacity:0.5;">사회적경제혁신센터 개소 · 2026년 5월 — 지금이 시작할 때</span>
     </p>
   </div>
 
   <!-- 15: 추가 제언 — Cave Arts Festival -->
-  <div class="slide slide-deep" data-index="14">
+  <div class="slide slide-deep" data-index="21">
     <h2>추가 제언: <span class="accent">광명동굴</span> × 업사이클 아트 페스티벌</h2>
     <p class="lead">에딘버러 프린지처럼 — 예술가가 직접 기획하고, 광명동굴이 무대가 됩니다</p>
     <div class="content-grid cols-2">
@@ -643,7 +873,7 @@
   <button type="button" onclick="next()" aria-label="다음">›</button>
 </div>
 <div class="progress" id="progress"></div>
-<div class="slide-counter" id="counter">1 / 15</div>
+<div class="slide-counter" id="counter">1 / 22</div>
 
 <script>
   const slides = document.querySelectorAll('.slide');
