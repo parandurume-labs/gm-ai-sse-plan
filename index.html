@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>광명시 사회연대경제 대전환 — AI × 오픈소스 × CWB</title>
+<title>역불약우 주불약마 — AI를 부리는 도시 광명: 청년·교육·사회연대경제 대전환 정책 제안</title>
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Noto+Serif+KR:wght@400;700&display=swap');
 
   :root {
     --primary: #1a1a2e;
@@ -198,29 +198,100 @@
       overflow: hidden;
     }
   }
+
+  /* ── 2026.12 개정: 청년·거버넌스 확장용 스타일 ── */
+  .classic { font-family: 'Noto Serif KR', 'Nanum Myeongjo', serif; font-size: 44px; letter-spacing: 6px; color: #fff; text-align: center; line-height: 1.5; }
+  .classic .em { color: var(--yellow); }
+  .classic-ko { font-size: 22px; color: var(--text-muted); text-align: center; line-height: 1.7; word-break: keep-all; max-width: 1000px; }
+  .classic-src { font-size: 15px; color: var(--text-muted); opacity: 0.6; text-align: center; }
+  .tag { display: inline-block; font-size: 13px; font-weight: 700; padding: 3px 10px; border-radius: 50px; margin-right: 6px; margin-bottom: 6px; letter-spacing: 0.5px; }
+  .tag.gov { background: rgba(79,195,247,0.15); color: var(--blue); border: 1px solid rgba(79,195,247,0.35); }
+  .tag.gm { background: rgba(0,210,160,0.15); color: var(--green); border: 1px solid rgba(0,210,160,0.35); }
+  .tag.warn { background: rgba(233,69,96,0.15); color: var(--highlight); border: 1px solid rgba(233,69,96,0.35); }
+  .card.ok { border-color: rgba(0,210,160,0.3); background: rgba(0,210,160,0.05); }
+  .card.bad { border-color: rgba(233,69,96,0.3); background: rgba(233,69,96,0.05); }
+  .ladder { display: flex; flex-direction: column; gap: 6px; width: 100%; }
+  .rung { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 18px; border-radius: 10px; font-size: 18px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); word-break: keep-all; }
+  .rung .lv { font-weight: 700; min-width: 170px; }
+  .rung .desc { color: var(--text-muted); flex: 1; font-size: 16px; }
+  .rung.power { border-color: rgba(0,210,160,0.35); background: rgba(0,210,160,0.06); }
+  .rung.power .lv { color: var(--green); }
+  .rung.token { border-color: rgba(255,183,77,0.35); background: rgba(255,183,77,0.06); }
+  .rung.token .lv { color: var(--orange); }
+  .rung.non { opacity: 0.55; }
+  .rung .now { font-size: 13px; font-weight: 700; color: var(--highlight); border: 1px solid var(--highlight); border-radius: 50px; padding: 2px 10px; white-space: nowrap; }
+  .rung .goal { font-size: 13px; font-weight: 700; color: var(--green); border: 1px solid var(--green); border-radius: 50px; padding: 2px 10px; white-space: nowrap; }
+  .step-no { display: inline-block; font-size: 14px; font-weight: 900; color: var(--gradient-1); letter-spacing: 2px; margin-bottom: 6px; }
+  .src-list { width: 100%; columns: 2; column-gap: 40px; font-size: 14px; color: var(--text-muted); line-height: 1.7; }
+  .src-list li { break-inside: avoid; margin-bottom: 4px; word-break: keep-all; }
+  .src-list a { color: var(--blue); text-decoration: none; }
+  .footnote { font-size: 13px; color: var(--text-muted); opacity: 0.7; width: 100%; text-align: left; word-break: keep-all; }
+  /* 노트북·빔프로젝터(720p)·PDF 인쇄용 압축 레이아웃 */
+  @media print, (max-height: 800px) and (min-width: 769px) {
+    .slide { padding: 24px 56px; gap: 12px; }
+    .slide h2 { font-size: 34px; margin-bottom: 2px; }
+    .slide .lead { font-size: 18px; line-height: 1.45; }
+    .content-grid { gap: 12px; }
+    .card { padding: 12px 16px; }
+    .card .icon { font-size: 24px; margin-bottom: 4px; }
+    .card h3 { font-size: 18px; margin-bottom: 4px; }
+    .card p { font-size: 15px; line-height: 1.5; }
+    .card .shot-frame { height: 150px; margin-bottom: 8px; }
+    .highlight-box { padding: 12px 22px; margin-top: 4px; }
+    .highlight-box p { font-size: 16px; line-height: 1.55; }
+    .stat-row { margin-bottom: 4px; gap: 12px; }
+    .stat { padding: 10px; }
+    .stat .number { font-size: 32px; }
+    .stat .label { font-size: 14px; }
+    .d-row { padding: 7px 14px; }
+    .d-row .d-label { font-size: 16px; }
+    .d-row .d-value { font-size: 16px; }
+    .d-row .d-value.new { font-size: 17px; }
+    .impact-label { font-size: 22px; margin-top: 10px; padding: 10px; }
+    .timeline-item { margin-bottom: 14px; }
+    .timeline-item h3 { font-size: 19px; }
+    .timeline-item p { font-size: 15px; }
+    .diagram-node { padding: 14px 24px; font-size: 18px; min-width: 140px; }
+    .diagram-arrow { font-size: 26px; }
+    .rung { padding: 6px 14px; font-size: 16px; }
+    .rung .desc { font-size: 14px; }
+    .classic { font-size: 34px; }
+    .classic-ko { font-size: 18px; }
+    .quote { font-size: 22px; }
+    .tag { font-size: 12px; padding: 2px 8px; margin-bottom: 3px; }
+    .step-no { font-size: 12px; margin-bottom: 2px; }
+    .src-list { font-size: 12.5px; line-height: 1.55; }
+  }
+  @media (max-width: 768px) {
+    .classic { font-size: 24px; letter-spacing: 2px; }
+    .classic-ko { font-size: 15px; }
+    .rung { flex-wrap: wrap; font-size: 14px; }
+    .rung .lv { min-width: 0; }
+    .src-list { columns: 1; font-size: 12px; }
+  }
 </style>
 </head>
 <body>
 
 <div class="deck" id="deck">
 
-  <!-- 1: Cover -->
+  <!-- 1: 표지 -->
   <div class="slide slide-cover active" data-index="0">
-    <div class="badge">GM Open Governance 2026</div>
-    <h1>보편적 접근의 시대,<br>격차는 <span class="accent">활용</span>에서 갈립니다</h1>
-    <p class="subtitle">광명시 인공지능 기반 사회연대경제 대전환 — AI × 오픈소스 × CWB</p>
-    <p class="meta">2026년 3월</p>
+    <div class="badge">GM Open Governance · 2026.12 개정판</div>
+    <h1>역불약우 주불약마<br>AI를 <span class="accent">부리는</span> 도시, 광명</h1>
+    <p class="subtitle">청년 · 교육 · 사회연대경제를 하나로 묶는 대전환 정책 제안<br>AI × 오픈소스 × CWB × 민관 협력 거버넌스</p>
+    <p class="meta">2026년 12월 · 정책 제안용 발표 자료</p>
   </div>
 
-  <!-- 2: The Pivot — AI capability is escalating fast, and reaching everyone -->
+  <!-- 2: AI 접근의 보편화 -->
   <div class="slide slide-dark" data-index="1">
     <h2>이번 달에도, <span class="accent">AI는 더 강력해지고 더 가까워졌습니다</span></h2>
-    <p class="lead">Fable 같은 최상위 에이전트의 압도적 성능 향상, Hermes 같은 오픈 모델의 빠른 확산 — 두 흐름이 겹치며 접근 장벽이 무너지는 속도가 달라졌습니다</p>
+    <p class="lead">최상위 에이전트의 성능 향상, 오픈 모델의 확산, 그리고 국가가 무상으로 나눠주는 '모두의 AI' — 세 흐름이 동시에 접근 장벽을 허물고 있습니다</p>
     <div class="content-grid cols-3">
       <div class="card">
         <div class="icon">🚀</div>
         <h3>Fable — 정점의 역량, 도구로 내려오다</h3>
-        <p>클로드 기반 최상위 자율 에이전트의 성능이 기하급수적으로 향상 — 유료 서비스지만 5인 조직도 구독료 수준으로 접근 가능</p>
+        <p>클로드 기반 최상위 자율 에이전트의 성능이 빠르게 향상 — 유료 서비스지만 5인 조직도 구독료 수준으로 접근 가능</p>
       </div>
       <div class="card">
         <div class="icon">🧬</div>
@@ -228,17 +299,17 @@
         <p>최상위권 성능의 모델이 오픈소스로 공개 — 라이선스 비용 없이 누구나 커스터마이즈 가능</p>
       </div>
       <div class="card">
-        <div class="icon">🌍</div>
-        <h3>공통점: 접근 장벽의 붕괴</h3>
-        <p>과거엔 대기업·정부만 쓰던 역량이 이제는 구독료·오픈소스로, 개인과 5인 사회적기업도 동일 선상에서 사용</p>
+        <div class="icon">🇰🇷</div>
+        <h3>모두의 AI — 1인 1 반려 AI</h3>
+        <p>과기정통부·NIPA가 국산 AI 기반 범용 챗봇과 공공 AI 에이전트를 전 국민에게 무상 제공 — 'AI를 계산기처럼' 쓰는 시대</p>
       </div>
     </div>
     <div class="highlight-box">
-      <p>🔑 인공지능 혁명의 진짜 특징: <strong style="color:var(--green)">역량은 기하급수적으로 강해지는데, 접근 비용은 계속 낮아지는 이중 가속</strong>이 지금 벌어지고 있습니다</p>
+      <p>🔑 도구는 모두에게 주어졌습니다. 이제 질문은 <strong style="color:var(--green)">"누가 AI를 가졌나"가 아니라 "누가 AI를 부릴 줄 아는가"</strong>입니다</p>
     </div>
   </div>
 
-  <!-- 1.5: Hermes 실증사례 — 5인 예비사회적기업이 실제로 쓰는 자율 에이전트 -->
+  <!-- 3: Hermes 실증사례 -->
   <div class="slide slide-warm" data-index="2">
     <h2>광명 현장의 <span class="accent">실증사례</span>: 자율 에이전트가 이미 일하고 있습니다</h2>
     <p class="lead">광명시 창업기업지원센터 입주 예비사회적기업이 Hermes 에이전트로 콘텐츠 제작부터 배포까지 처리한 실제 사례</p>
@@ -267,8 +338,88 @@
     </div>
   </div>
 
-  <!-- 2.5: The New Inequality -->
+  <!-- 4: 문제① 청년 첫 사다리 붕괴 -->
   <div class="slide slide-deep" data-index="3">
+    <h2>문제 ①: 청년의 <span class="accent">첫 사다리</span>가 사라지고 있습니다</h2>
+    <p class="lead">전체 취업자는 늘어나는데 청년만 줄어듭니다 — 사회초년생이 배우던 초급 업무가 가장 먼저 AI로 넘어갔습니다</p>
+    <div class="stat-row">
+      <div class="stat"><div class="number pink">42.9%</div><div class="label">청년(15~29세) 고용률<br>2026.10 · 전년比 −1.7%p</div></div>
+      <div class="stat"><div class="number orange">−19.6만</div><div class="label">청년 취업자 감소<br>전체 취업자는 +13.9만</div></div>
+      <div class="stat"><div class="number yellow">94%</div><div class="label">최근 4년 청년 일자리 감소분 중<br>AI 고노출 업종 비중(한국은행)</div></div>
+      <div class="stat"><div class="number blue">6~16%</div><div class="label">AI 고노출 직무 22~25세 고용 감소<br>(2022년 대비, 미국)</div></div>
+    </div>
+    <div class="content-grid cols-2">
+      <div class="card">
+        <div class="icon">📉</div>
+        <h3>연공편향 기술변화</h3>
+        <p>같은 AI 고노출 업종에서도 주니어 고용은 줄고 숙련 시니어 고용은 유지·증가 — 기업은 신입 대신 <strong style="color:var(--highlight)">"경력자 + AI"</strong>를 선택합니다</p>
+      </div>
+      <div class="card">
+        <div class="icon">🪜</div>
+        <h3>사라진 것은 일자리가 아니라 '견습'</h3>
+        <p>자료 정리·문서 초안·기초 분석은 원래 청년이 일을 배우던 통로였습니다. 그 단계가 지워지면 <strong style="color:var(--yellow)">숙련으로 가는 길 자체</strong>가 끊깁니다</p>
+      </div>
+    </div>
+    <p class="footnote">※ 한국은행은 청년고용 위축을 AI만의 결과로 단정하지 않으며, 과잉채용 정상화·경력직 선호·사내교육 약화 등 기존 변화를 AI가 가속한 것으로 진단합니다. 출처는 마지막 슬라이드.</p>
+  </div>
+
+  <!-- 5: 기업의 계산 -->
+  <div class="slide slide-accent" data-index="4">
+    <h2>기업의 계산: 왜 <span class="accent">청년 대신 AI</span>인가</h2>
+    <p class="lead">감정의 문제가 아니라 합리적 선택입니다 — 그래서 '취업 교육' 몇 시간으로는 뒤집히지 않습니다</p>
+    <div class="content-grid cols-3">
+      <div class="card bad">
+        <div class="icon">⚡</div>
+        <h3>1. 성과</h3>
+        <p>회의록·데이터 입력·표준 답변·초급 코딩 — 과거 신입이 하던 업무를 AI가 더 빠르고 더 잘합니다. 업무당 처리비용은 사람의 일부에 불과</p>
+      </div>
+      <div class="card bad">
+        <div class="icon">🧾</div>
+        <h3>2. HR 부담</h3>
+        <p>채용·온보딩·교육·노무·이직 관리가 필요 없습니다. 바로 투입되고, 그만두지 않고, 갈등도 없습니다</p>
+      </div>
+      <div class="card bad">
+        <div class="icon">🔒</div>
+        <h3>3. 기술 유출</h3>
+        <p>공들여 가르친 신입이 경쟁사로 옮기며 노하우가 새어나갈 위험이 없습니다. 지식은 회사 시스템 안에 남습니다</p>
+      </div>
+    </div>
+    <div class="highlight-box">
+      <p>🎯 그러므로 청년 정책의 목표는 "AI보다 잘하는 청년"이 아닙니다. <strong style="color:var(--green)">AI를 부려서 AI 혼자보다 더 큰 성과를 내고, 그 과정이 공개적으로 검증되는 청년</strong>이어야 기업의 계산이 바뀝니다</p>
+    </div>
+  </div>
+
+  <!-- 6: 문제② 기능 위주 교육 -->
+  <div class="slide slide-dark" data-index="5">
+    <h2>문제 ②: 청년 AI 교육이 <span class="accent">기능 교육</span>에 갇혀 있습니다</h2>
+    <p class="lead">특정 모델·특정 기능의 사용법은 6개월이면 낡고, 무엇보다 AI에게 직접 물어보면 배울 수 있습니다</p>
+    <div class="disruption">
+      <div class="d-head old">지금의 교육</div>
+      <div class="d-head-spacer"></div>
+      <div class="d-head new">대전환 시대의 교육</div>
+      <div class="d-row before"><span class="d-icon">🧰</span><span class="d-label">특정 모델·툴 사용법</span><span class="d-value old">기능 따라하기</span></div>
+      <div class="d-arrow">→</div>
+      <div class="d-row after"><span class="d-icon">🎯</span><span class="d-label">문제 정의·업무 분해</span><span class="d-value new">무엇을 시킬지</span></div>
+      <div class="d-row before"><span class="d-icon">📚</span><span class="d-label">AI로 독학 가능한 강의</span><span class="d-value old">강사 의존</span></div>
+      <div class="d-arrow">→</div>
+      <div class="d-row after"><span class="d-icon">🧪</span><span class="d-label">AI 튜터로 기초, 사람은 현장·판단</span><span class="d-value new">역할 분리</span></div>
+      <div class="d-row before"><span class="d-icon">✅</span><span class="d-label">결과물 '생성'</span><span class="d-value old">그럴듯함</span></div>
+      <div class="d-arrow">→</div>
+      <div class="d-row after"><span class="d-icon">🔍</span><span class="d-label">결과 검증·책임</span><span class="d-value new">믿을 수 있음</span></div>
+      <div class="d-row before"><span class="d-icon">👤</span><span class="d-label">혼자 쓰는 개인 생산성</span><span class="d-value old">개인기</span></div>
+      <div class="d-arrow">→</div>
+      <div class="d-row after"><span class="d-icon">🤝</span><span class="d-label">사람+AI 팀을 조직하는 리더십</span><span class="d-value new">능군(能群)</span></div>
+      <div class="d-row before"><span class="d-icon">📄</span><span class="d-label">수료증·참여 인원</span><span class="d-value old">출석 실적</span></div>
+      <div class="d-arrow">→</div>
+      <div class="d-row after"><span class="d-icon">🌐</span><span class="d-label">공개 기여 이력·실사용자</span><span class="d-value new">검증된 포트폴리오</span></div>
+    </div>
+    <div class="impact-label">
+      원칙: <span class="compression">AI로 배울 수 있는 것에 사람의 교육 예산을 쓰지 않는다</span>
+    </div>
+  </div>
+
+  <!-- 7: 활용 불평등 -->
+  <div class="slide slide-warm" data-index="6">
     <h2>그런데 <span class="accent">아무나 누리지 못하는</span> 이유</h2>
     <p class="lead">자원은 보편화됐지만, 그것을 실제로 써서 성과를 만드는 역량은 여전히 소수에게 머뭅니다</p>
     <div class="content-grid cols-2">
@@ -296,8 +447,171 @@
     </div>
   </div>
 
-  <!-- 2.6: Gwangmyeong's Answer -->
-  <div class="slide slide-accent" data-index="4">
+  <!-- 8: 역불약우 주불약마 -->
+  <div class="slide slide-deep" data-index="7">
+    <p class="classic">力不若牛 走不若馬<br>而牛馬爲用 何也<br>曰 <span class="em">人能群</span> 彼不能群也</p>
+    <p class="classic-ko">"힘은 소만 못하고 달리기는 말만 못한데, 소와 말이 사람에게 쓰이는 것은 어째서인가?<br>사람은 무리를 이룰 수 있고, 저들은 그러지 못하기 때문이다."</p>
+    <p class="classic-src">— 『순자(荀子)』 왕제(王制)편</p>
+    <div class="content-grid cols-3">
+      <div class="card">
+        <div class="icon">🐂</div>
+        <h3>대체가 아니라 부림</h3>
+        <p>사람은 소와 힘을 겨루지 않았습니다. AI와 '누가 더 잘하나'를 겨루는 교육·정책은 출발부터 지는 게임입니다</p>
+      </div>
+      <div class="card">
+        <div class="icon">🧭</div>
+        <h3>능군(能群) — 조직하는 능력</h3>
+        <p>순자의 답은 '더 강해서'가 아니라 '함께 조직할 줄 알아서'입니다. 역할을 나누고(分) 규범을 세우는(義) 능력</p>
+      </div>
+      <div class="card">
+        <div class="icon">🤝</div>
+        <h3>그것이 곧 사회연대경제</h3>
+        <p>연대·협동·거버넌스는 AI가 대신할 수 없는 인간의 본령입니다. <strong style="color:var(--green)">AI 리더십 교육과 사회연대경제는 같은 정책</strong>입니다</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 9: AI 리더십 역량 모델 -->
+  <div class="slide slide-accent" data-index="8">
+    <h2>AI를 부리는 역량 = <span class="accent">AI 리더십</span></h2>
+    <p class="lead">광명이 길러야 할 것은 'AI 사용자'가 아니라 'AI 챔피언' — 사람과 AI로 이루어진 팀을 이끄는 사람입니다</p>
+    <div class="content-grid cols-3">
+      <div class="card"><div class="step-no">01 · 정의</div><h3>🎯 문제를 정의한다</h3><p>무엇이 진짜 문제이고, 무엇을 성공으로 볼지 정한다 — AI가 가장 못하는 일</p></div>
+      <div class="card"><div class="step-no">02 · 위임</div><h3>🧩 일을 나누고 맡긴다</h3><p>업무를 과업으로 쪼개 에이전트·도구·사람에게 배분하고 흐름을 설계한다</p></div>
+      <div class="card"><div class="step-no">03 · 검증</div><h3>🔍 결과를 검증한다</h3><p>사실·근거·편향을 점검하고 품질 기준을 세운다 — 책임은 사람이 진다</p></div>
+      <div class="card"><div class="step-no">04 · 규범</div><h3>⚖️ 책임·윤리·보안</h3><p>개인정보·저작권·공공성 기준을 지키며 쓰는 법, 써서는 안 될 때를 아는 판단</p></div>
+      <div class="card"><div class="step-no">05 · 조직</div><h3>🤝 사람을 모은다</h3><p>동료·시민·기관을 엮어 함께 일하게 만든다 — 능군(能群)의 현대적 형태</p></div>
+      <div class="card"><div class="step-no">06 · 공유</div><h3>🔓 오픈소스로 남긴다</h3><p>잘 된 방법을 코드·문서로 공개해 다음 사람이 이어받게 한다 — 개인기를 공공재로</p></div>
+    </div>
+    <div class="highlight-box">
+      <p>💡 이 여섯 가지는 특정 모델이 바뀌어도 낡지 않습니다. 청년·공무원·사회연대경제기업 <strong style="color:var(--green)">모두에게 같은 역량 모델</strong>을 적용합니다</p>
+    </div>
+  </div>
+
+  <!-- 10: 모두의 AI 시대 광명의 빈칸 -->
+  <div class="slide slide-dark" data-index="9">
+    <h2>'모두의 AI' 시대, 광명의 <span class="accent">빈칸</span></h2>
+    <p class="lead">국가는 이미 'AI를 부리는 사람'을 기르는 쪽으로 움직였습니다. 광명은 지금 설계 단계에 들어가야 합니다</p>
+    <div class="content-grid cols-2">
+      <div class="card ok">
+        <div class="icon">🇰🇷</div>
+        <h3>국가는 이렇게 움직이고 있습니다</h3>
+        <p>
+        <span class="tag gov">행안부</span>공무원·공공기관 직원 <strong>2만 명 'AI 챔피언'</strong> 양성(2030년, 정원의 약 2%)<br>
+        <span class="tag gov">행안부</span>AI 정부 실험실·공공 GitLab — 공무원이 직접 만든 도구를 공개·공유<br>
+        <span class="tag gov">과기정통부</span>'모두의 AI' — 전 국민 1인 1 AI 에이전트<br>
+        <span class="tag gov">사례</span>서울 자치구도 'AI챔피언 블루' 인증자를 배출하며 경쟁 중
+        </p>
+      </div>
+      <div class="card bad">
+        <div class="icon">🧩</div>
+        <h3>광명에 비어 있는 것</h3>
+        <p>
+        <span class="tag warn">빈칸</span>AI 챔피언을 누가·몇 명·어떤 과제로 기를지에 대한 시 차원 목표<br>
+        <span class="tag warn">빈칸</span>툴 실습 위주의 일회성 교육을 넘어서는 역량 모델<br>
+        <span class="tag warn">빈칸</span>청년·교육·사회연대경제·행정 AX를 잇는 공동 설계 구조<br>
+        <span class="tag warn">빈칸</span>교육 성과를 '참여 인원'이 아닌 '해결된 문제'로 재는 지표
+        </p>
+      </div>
+    </div>
+    <div class="highlight-box">
+      <p>⏳ 기회의 창: 광명시는 <strong style="color:var(--green)">2027년 예산에 AI기본사회 1,857억·청년 112억</strong>을 편성했고, 2026~2028 'AI 광명 추진계획'을 수립 중입니다 — <strong>지금 설계에 반영하지 않으면 3년간 기능 교육이 반복됩니다</strong></p>
+    </div>
+  </div>
+
+  <!-- 11: 문제③ 설계 배제·실행 동원 -->
+  <div class="slide slide-warm" data-index="10">
+    <h2>문제 ③: 시민은 <span class="accent">설계에서 빠지고</span> 실행에 동원됩니다</h2>
+    <p class="lead">아른스타인(Arnstein)의 시민참여 사다리로 보면, 많은 사업이 '형식적 참여' 단계에 머뭅니다</p>
+    <div class="ladder">
+      <div class="rung power"><span class="lv">8 · 시민통제</span><span class="desc">시민이 사업을 기획·운영·평가</span><span class="goal">시민권력</span></div>
+      <div class="rung power"><span class="lv">7 · 권한위임</span><span class="desc">특정 영역의 결정권과 예산을 시민·민간에 위임</span><span class="goal">시민권력</span></div>
+      <div class="rung power"><span class="lv">6 · 파트너십</span><span class="desc">민관이 설계·책임·성과를 공유 ← 광명이 도달해야 할 최소선</span><span class="goal">목표</span></div>
+      <div class="rung token"><span class="lv">5 · 회유</span><span class="desc">위원회에 일부 참여시키지만 결정은 행정이 보유</span><span class="now">현재 다수</span></div>
+      <div class="rung token"><span class="lv">4 · 상담</span><span class="desc">공청회·설문으로 의견을 듣지만 반영은 보장되지 않음</span><span class="now">현재 다수</span></div>
+      <div class="rung token"><span class="lv">3 · 정보제공</span><span class="desc">이미 정해진 사업을 알리고 참여자를 모집</span><span class="now">현재 다수</span></div>
+      <div class="rung non"><span class="lv">2 · 치료 / 1 · 조작</span><span class="desc">참여를 명분으로 동원·설득</span><span></span></div>
+    </div>
+    <div class="highlight-box">
+      <p>🔁 흔한 순환: <strong>용역이 설계 → 부서가 확정 → 공모 → 민간은 '참여자'로 모집 → 성과는 참여 인원수</strong>. 현장을 아는 조직은 빠지고, 현장과 맞지 않는 프로그램에 사람이 채워집니다</p>
+    </div>
+  </div>
+
+  <!-- 12: 분절에서 통합으로 -->
+  <div class="slide slide-deep" data-index="11">
+    <h2>분절에서 통합으로: <span class="accent">대전환</span>은 하나의 정책입니다</h2>
+    <p class="lead">사회연대경제·교육·청년·행정 AX를 따로 보면 각각 작은 사업이 되고, 함께 보면 도시의 체질이 바뀝니다</p>
+    <div class="content-grid cols-2">
+      <div class="card bad">
+        <div class="icon">🧱</div>
+        <h3>지금: 부서별 칸막이</h3>
+        <p>
+        · 사회연대경제 부서 — 기업 지원·판로<br>
+        · 교육 부서 — AI 체험·캠프<br>
+        · 청년 부서 — 주거·취업 교육<br>
+        · 정보화 부서 — 행정 AX·공무원 교육<br>
+        → 같은 청년이 네 번 '참여자'로 동원되고, 성과는 어디에도 쌓이지 않음
+        </p>
+      </div>
+      <div class="card ok">
+        <div class="icon">🔗</div>
+        <h3>대전환: 하나의 미션, 공동 설계</h3>
+        <p>
+        <strong style="color:var(--green)">미션</strong> — "AI를 부리는 시민과 조직이 지역 문제를 푼다"<br>
+        · 공동 KPI: 해결된 문제 · 공개된 산출물 · 연결된 일자리<br>
+        · 공동 예산: 사업을 쪼개지 않고 '프로젝트' 단위로 묶음<br>
+        · 공동 거버넌스: 설계 단계부터 민관이 함께<br>
+        → 청년의 기여가 포트폴리오로, 조직의 성과가 CWB 자산으로 쌓임
+        </p>
+      </div>
+    </div>
+    <div class="diagram">
+      <div class="diagram-node se">🤝 사회연대경제</div>
+      <div class="diagram-arrow">+</div>
+      <div class="diagram-node ai">🎓 교육</div>
+      <div class="diagram-arrow">+</div>
+      <div class="diagram-node citizen">🧑‍💻 청년</div>
+      <div class="diagram-arrow">+</div>
+      <div class="diagram-node city">🏛️ 행정 AX</div>
+      <div class="diagram-arrow">=</div>
+      <div class="diagram-node cwb">🔁 광명 대전환</div>
+    </div>
+  </div>
+
+  <!-- 13: 정부 연계 정책 맵 -->
+  <div class="slide slide-accent" data-index="12">
+    <h2>다행히, <span class="accent">연계할 정부 정책</span>이 준비되어 있습니다</h2>
+    <p class="lead">새로 돈을 만드는 것이 아니라, 흩어진 국가 정책을 광명의 한 프로젝트로 엮는 것이 핵심입니다</p>
+    <div class="content-grid cols-3">
+      <div class="card">
+        <h3>⚖️ 사회연대경제기본법</h3>
+        <p><span class="tag gov">행안부</span>2026.8.20 국회 통과 · 공포 6개월 후 시행<br>대통령 소속 발전위원회, 사회연대금융, 공공기관 우선구매<br><span class="tag gm">광명 연결</span>조례 정비 + 청년 오픈소스 SSE 기업을 우선구매 대상으로</p>
+      </div>
+      <div class="card">
+        <h3>👷 2027 청년 일자리</h3>
+        <p><span class="tag gov">고용부</span>청년 일자리 예산 3.3조(+7천억)<br>K-뉴딜 아카데미 4,895억·5만 명(중견·공공기관도 참여)<br>청년 AI 첫 일자리 경력 지원 145억·750명<br><span class="tag gm">광명 연결</span>관내 앵커기관·기업과 공동 아카데미 설계</p>
+      </div>
+      <div class="card">
+        <h3>🏛️ AI 민주정부</h3>
+        <p><span class="tag gov">행안부</span>AI 챔피언 2만 명, 공무원 AI 교육 의무화<br>AI 정부 실험실·공공 GitLab 공유<br><span class="tag gm">광명 연결</span>부서별 AI 챔피언 지정 + 청년과의 공동 과제</p>
+      </div>
+      <div class="card">
+        <h3>🤖 모두의 AI</h3>
+        <p><span class="tag gov">과기정통부</span>국산 AI 기반 무상 범용 AI·공공 AI 에이전트<br><span class="tag gm">광명 연결</span>도구 비용 0 — 교육은 '사용법'이 아닌 '부리는 법'에 집중</p>
+      </div>
+      <div class="card">
+        <h3>🔓 오픈소스 인재</h3>
+        <p><span class="tag gov">과기정통부·NIPA</span>오픈소스 컨트리뷰션 아카데미, 오픈소스 AI·SW 커뮤니티 지원<br><span class="tag gm">광명 연결</span>광명 프로젝트를 아카데미 공식 과제로 등록</p>
+      </div>
+      <div class="card">
+        <h3>🏙️ 광명시 자체 재원</h3>
+        <p><span class="tag gm">광명시</span>2027 본예산 AI기본사회 1,857억 · 청년 112억<br>AI 광명 추진계획(2026~2028) · AI기본사회추진단<br><span class="tag gm">광명 연결</span>국비 사업의 지방 매칭과 통합 설계</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 14: 광명의 답 -->
+  <div class="slide slide-dark" data-index="13">
     <h2>광명의 답: <span class="accent">활용 격차</span>를 지역 자산으로 해소</h2>
     <p class="lead">AI 도슨트가 활용을 확산시키고, 오픈소스·CWB가 그 성과를 지역에 붙잡아 둡니다</p>
     <div class="content-grid cols-3">
@@ -322,8 +636,260 @@
     </div>
   </div>
 
-  <!-- 3: AI Skill Disruption -->
-  <div class="slide slide-dark" data-index="5">
+  <!-- 15: 광명 AI 캠퍼스 -->
+  <div class="slide slide-warm" data-index="14">
+    <h2><span class="accent">광명 AI 캠퍼스</span>: 도시 전체가 배움터입니다</h2>
+    <p class="lead">건물 하나를 짓는 대신, 이미 있는 거점을 하나의 캠퍼스로 묶고 '강의'가 아닌 '프로젝트'로 배웁니다</p>
+    <div class="content-grid cols-4">
+      <div class="card"><div class="icon">🏢</div><h3>본관 · 혁신 허브</h3><p>사회적경제혁신센터 — 프로젝트 협업·SSE 인큐베이팅·성과공유</p></div>
+      <div class="card"><div class="icon">💡</div><h3>실습관</h3><p>디지털혁신교육센터 — AI·에이전트 실습, 청소년~시니어 생애주기 과정</p></div>
+      <div class="card"><div class="icon">📚</div><h3>마을 강의실 45곳</h3><p>작은도서관 — AI 도슨트 활동·마을 실험·청년 디지털 쉘터</p></div>
+      <div class="card"><div class="icon">🌐</div><h3>온라인 캠퍼스</h3><p>GitHub 조직 — 모든 과제·코드·문서가 공개되는 열린 교실</p></div>
+    </div>
+    <div class="content-grid cols-4">
+      <div class="card ok"><h3>🧑‍💻 청년 AI 챔피언 트랙</h3><p>오픈소스 기여 → 메인테이너 → 글로벌 프로젝트</p></div>
+      <div class="card ok"><h3>🏛️ 공무원 AI 챔피언 트랙</h3><p>부서 과제를 청년과 함께 해결, 행안부 인증 연계</p></div>
+      <div class="card ok"><h3>🧓 AI 도슨트 트랙</h3><p>은퇴자·경력보유여성이 이웃에게 확산·현장 검증</p></div>
+      <div class="card ok"><h3>🏪 SSE 기업 AX 트랙</h3><p>사회연대경제기업 업무 재설계·AI 스킬 도입</p></div>
+    </div>
+    <div class="highlight-box">
+      <p>📐 캠퍼스 운영 원칙: <strong style="color:var(--green)">기초는 AI 튜터와 모두의 AI로, 사람의 시간은 현장·협업·검증·피드백에</strong> — 수료증 대신 공개 기여 이력이 졸업장입니다</p>
+    </div>
+  </div>
+
+  <!-- 16: 청년 오픈소스 참여 경로 -->
+  <div class="slide slide-deep" data-index="15">
+    <h2>청년 <span class="accent">오픈소스 프로젝트 참여</span> 경로</h2>
+    <p class="lead">광명의 실제 문제에서 시작해 세계의 프로젝트로 — 단계마다 검증 가능한 포트폴리오가 쌓입니다</p>
+    <div class="content-grid cols-4">
+      <div class="card">
+        <div class="step-no">STEP 1 · 입문</div>
+        <h3>🌱 첫 기여</h3>
+        <p>광명 프로젝트의 문서·번역·테스트·이슈 정리부터. Git·리뷰 문화·AI 코딩 에이전트 협업을 몸으로 익힘<br><span class="tag gov">연계</span>컨트리뷰션 아카데미 체험형</p>
+      </div>
+      <div class="card">
+        <div class="step-no">STEP 2 · 참여</div>
+        <h3>🛠️ 시민 프로젝트 팀</h3>
+        <p>도슨트·공무원·SSE 기업이 제기한 실제 문제를 팀으로 해결. 사용자 피드백 → 개선을 반복<br><span class="tag gov">연계</span>컨트리뷰션 아카데미 참여형</p>
+      </div>
+      <div class="card">
+        <div class="step-no">STEP 3 · 운영</div>
+        <h3>🧭 메인테이너</h3>
+        <p>실사용 중인 프로젝트를 책임지고 운영 — 후배 리뷰·릴리스·로드맵. 운영·유지보수가 SSE 일자리로<br><span class="tag gov">연계</span>청년 AI 첫 일자리·K-뉴딜 아카데미</p>
+      </div>
+      <div class="card">
+        <div class="step-no">STEP 4 · 글로벌</div>
+        <h3>🌍 글로벌 확산</h3>
+        <p>광명에서 만든 개선을 원 프로젝트(업스트림)에 기여, 국제 커뮤니티 발표, 해외 도시와 공동 개발<br><span class="tag gov">연계</span>글로벌 AI 허브·국제기구 실증</p>
+      </div>
+    </div>
+    <div class="highlight-box">
+      <p>📁 포트폴리오 = 머지된 PR · 코드 리뷰 이력 · 실사용자 수 · 해결한 지역 문제 — <strong style="color:var(--green)">자기소개서가 아니라 누구나 확인 가능한 공개 기록</strong>이 청년의 신용이 됩니다</p>
+    </div>
+  </div>
+
+  <!-- 17: 기업의 계산 뒤집기 -->
+  <div class="slide slide-accent" data-index="16">
+    <h2>기업의 계산을 <span class="accent">오픈소스로 뒤집기</span></h2>
+    <p class="lead">AI가 청년을 이긴 세 가지 이유는, 오픈소스 경력을 가진 청년에게는 오히려 강점이 됩니다</p>
+    <div class="disruption">
+      <div class="d-head old">AI가 이긴 이유</div>
+      <div class="d-head-spacer"></div>
+      <div class="d-head new">오픈소스 청년의 답</div>
+      <div class="d-row before"><span class="d-icon">⚡</span><span class="d-label">성과 — 초급 업무는 AI가 더 잘함</span></div>
+      <div class="d-arrow">→</div>
+      <div class="d-row after"><span class="d-icon">🧑‍✈️</span><span class="d-label">AI 에이전트를 부려 팀 단위 성과를 낸 기록이 공개되어 있음</span></div>
+      <div class="d-row before"><span class="d-icon">🧾</span><span class="d-label">HR 부담 — 채용·교육·관리 비용</span></div>
+      <div class="d-arrow">→</div>
+      <div class="d-row after"><span class="d-icon">🔍</span><span class="d-label">협업·리뷰 이력으로 채용 전 검증 완료, 온보딩 비용 최소</span></div>
+      <div class="d-row before"><span class="d-icon">🔒</span><span class="d-label">기술 유출 — 사람은 떠나며 노하우를 가져감</span></div>
+      <div class="d-arrow">→</div>
+      <div class="d-row after"><span class="d-icon">🔓</span><span class="d-label">처음부터 공개된 커먼즈 위에서 일함 — 유출이 아니라 확산, 기업은 그 위에서 차별화</span></div>
+      <div class="d-row before"><span class="d-icon">🪜</span><span class="d-label">견습 소멸 — 선배 어깨너머 배울 곳이 없음</span></div>
+      <div class="d-arrow">→</div>
+      <div class="d-row after"><span class="d-icon">👥</span><span class="d-label">공개 코드리뷰가 곧 견습 — 전 세계 선배에게 배움</span></div>
+    </div>
+    <div class="impact-label">
+      청년 정책의 전환: <span class="compression">취업 '교육'에서 공개 '경력' 만들기로</span>
+    </div>
+  </div>
+
+  <!-- 18: 다세대 전략 -->
+  <div class="slide slide-dark" data-index="17">
+    <h2><span class="accent">다세대 전략</span>: 도슨트와 청년의 역할 분업</h2>
+    <p class="lead">가르치는 은퇴 세대, 만드는 청년 세대 — 서로가 서로를 필요로 하는 구조</p>
+    <div class="content-grid cols-2">
+      <div class="card">
+        <div class="icon">🧓</div>
+        <h3>AI 도슨트 — 확산 담당</h3>
+        <p>
+        은퇴자·경력단절 여성이 AI 활용법을 배워 <strong style="color:var(--blue)">이웃에게 전파</strong><br>
+        · 인생 경험 + AI 리터러시 = 신뢰받는 전달자<br>
+        · 청년이 만든 오픈소스 도구를 현장에서 검증·개선 요청
+        </p>
+      </div>
+      <div class="card">
+        <div class="icon">🧑‍💻</div>
+        <h3>청년 개발자 — 제작 담당</h3>
+        <p>
+        도슨트가 쓰기 쉬운 <strong style="color:var(--green)">오픈소스 프로젝트를 발굴·개발·유지보수</strong><br>
+        · 소비자가 아닌 시민 생산자로 전환<br>
+        · 실사용 피드백(도슨트) ↔ 즉시 반영(청년) 순환 구조
+        </p>
+      </div>
+    </div>
+    <div class="highlight-box">
+      <p>🔗 도슨트 없이는 청년의 코드가 확산되지 못하고, 청년 없이는 도슨트가 쓸 도구가 없습니다 — <strong style="color:var(--green)">서로가 서로의 존재 이유</strong></p>
+    </div>
+  </div>
+
+  <!-- 19: 왜 청년 참여인가 -->
+  <div class="slide slide-warm" data-index="18">
+    <h2>왜 <span class="accent">청년 참여</span>가 지역 정책의 핵심인가</h2>
+    <p class="lead">기회박탈감은 고립과 극단화로, 사회연대경제 참여는 시민성 회복으로 이어집니다</p>
+    <div class="content-grid cols-2">
+      <div class="card">
+        <div class="icon">⚠️</div>
+        <h3>방치했을 때의 위험</h3>
+        <p>
+        기회에서 소외된 청년의 <strong style="color:var(--highlight)">상실감</strong>은 온라인 극단주의 콘텐츠가 파고드는 자리가 됩니다<br>
+        · 개인의 좌절이 아닌 <strong>사회 전체의 잠재 위험 요인</strong><br>
+        · 방치는 청년 문제와 사회 갈등을 동시에 키움
+        </p>
+      </div>
+      <div class="card">
+        <div class="icon">🌱</div>
+        <h3>사회연대경제가 주는 대안</h3>
+        <p>
+        오픈소스 개발·CWB 순환·지역 문제 해결에 <strong style="color:var(--green)">직접 기여하는 경험</strong><br>
+        · "쓸모없다"는 상실감 → "내가 만들었다"는 효능감<br>
+        · 동료 시민과의 협업이 고립을 대체
+        </p>
+      </div>
+    </div>
+    <div class="highlight-box">
+      <p>🔑 청년 실업 대책이자 포용적 AI 사회 전략이자, <strong style="color:var(--green)">건강한 민주시민 형성 정책</strong> — 광명이 하나로 풉니다</p>
+    </div>
+  </div>
+
+  <!-- 20: 작은도서관 디지털 커먼즈 -->
+  <div class="slide slide-deep" data-index="19">
+    <h2><span class="accent">45개 작은도서관</span> → 디지털 커먼즈</h2>
+    <p class="lead">지식의 저장소에서, 시민이 공공 서비스를 만드는 협력 거점으로</p>
+    <div class="content-grid cols-3">
+      <div class="card">
+        <div class="icon">📡</div>
+        <h3>AI 리터러시 거점</h3>
+        <p>프롬프트 설계·AI 검증 실습 현장</p>
+      </div>
+      <div class="card">
+        <div class="icon">🛡️</div>
+        <h3>청년 디지털 쉘터</h3>
+        <p>오픈소스로 역량을 쌓는 안전한 공간</p>
+      </div>
+      <div class="card">
+        <div class="icon">🧪</div>
+        <h3>마을 실험소</h3>
+        <p>지역 문제 발견 → MVP 즉시 실험</p>
+      </div>
+    </div>
+    <div class="highlight-box">
+      <p>🌱 오픈소스는 청년을 소비자에서 <strong style="color:var(--green)">시민 생산자</strong>로 전환시키는 가장 효과적인 경로</p>
+    </div>
+  </div>
+
+  <!-- 21: 공무원 변화 제도화 -->
+  <div class="slide slide-accent" data-index="20">
+    <h2>공무원의 변화는 <span class="accent">권고가 아닌 제도</span>로</h2>
+    <p class="lead">자발성에 맡기면 열정 있는 몇 명만 지칩니다 — 변화가 일어날 수밖에 없는 구조를 강제해야 합니다</p>
+    <div class="content-grid cols-3">
+      <div class="card"><div class="step-no">장치 1</div><h3>🏅 부서별 AI 챔피언 의무 지정</h3><p>모든 부서에 최소 1명, 행안부 AI 챔피언 인증과 연계해 연차별 목표 인원 공표</p></div>
+      <div class="card"><div class="step-no">장치 2</div><h3>🔧 연 1건 업무 재설계 과제</h3><p>부서마다 AI로 업무를 재설계하는 과제를 수행하고, 결과물은 공공 GitLab·오픈소스로 공개</p></div>
+      <div class="card"><div class="step-no">장치 3</div><h3>🧑‍🤝‍🧑 청년과 짝을 이루는 과제</h3><p>공무원은 문제·데이터·현장을, 청년은 AI·개발을 맡는 공동 과제 — 역(逆)멘토링 포함</p></div>
+      <div class="card"><div class="step-no">장치 4</div><h3>🚦 신규 사업 사전 심사</h3><p>교육·청년 사업 기획 시 "특정 모델·기능 위주인가? AI로 독학 가능한 내용인가? 설계 단계에 민간이 참여했나?" 체크리스트 통과 의무</p></div>
+      <div class="card"><div class="step-no">장치 5</div><h3>📈 평가·승진 반영</h3><p>AI 업무 재설계·공개 산출물·협업 성과를 성과평가와 인사 가점에 반영</p></div>
+      <div class="card"><div class="step-no">장치 6</div><h3>📜 조례로 고정</h3><p>(가칭) 광명시 AI 전환과 오픈소스 활용에 관한 조례 — 공개 원칙·공동 설계·성과 공개를 시장 교체와 무관하게 유지</p></div>
+    </div>
+  </div>
+
+  <!-- 22: 협력적 거버넌스 이론 -->
+  <div class="slide slide-dark" data-index="21">
+    <h2>민관 <span class="accent">협력적 거버넌스</span> 이론을 설계에 적용</h2>
+    <p class="lead">Ansell &amp; Gash(2008)의 협력적 거버넌스 모델과 오스트롬(Ostrom)의 공동생산·커먼즈 이론을 광명의 설계 원칙으로 옮깁니다</p>
+    <div class="content-grid cols-2">
+      <div class="card">
+        <h3>🧱 Ansell &amp; Gash — 4요소를 설계 체크리스트로</h3>
+        <p>
+        <strong style="color:var(--blue)">출발 조건</strong> — 민관 간 권력·자원·정보 불균형을 먼저 보정 (청년·소규모 조직 활동비·데이터 접근 보장)<br>
+        <strong style="color:var(--green)">제도 설계</strong> — 포괄적 참여, 명확한 규칙, 과정의 투명성 (회의록·결정·예산 공개)<br>
+        <strong style="color:var(--orange)">촉진적 리더십</strong> — 행정이 '발주자'가 아닌 '촉진자' 역할<br>
+        <strong style="color:var(--highlight)">협력 과정</strong> — 대면 대화 → 신뢰 구축 → 과정 헌신 → 공유된 이해 → <strong>중간 성과(small wins)</strong>의 순환
+        </p>
+      </div>
+      <div class="card">
+        <h3>🌳 Ostrom — 공동생산과 커먼즈</h3>
+        <p>
+        <strong style="color:var(--green)">공동생산(co-production)</strong> — 공공서비스는 행정과 시민이 함께 만들 때 품질이 높아진다: 청년·도슨트는 수혜자가 아니라 생산자<br>
+        <strong style="color:var(--blue)">커먼즈 설계원칙</strong> — 명확한 경계, 이용자가 규칙 제정에 참여, 상호 감시, 분쟁 조정, 자치권 인정<br>
+        → 오픈소스 프로젝트·데이터·AI 스킬을 <strong>광명의 디지털 커먼즈</strong>로 운영
+        </p>
+      </div>
+    </div>
+    <div class="highlight-box">
+      <p>🧭 핵심 원칙 한 줄: <strong style="color:var(--green)">"설계에 참여하지 않은 조직을 실행에 동원하지 않는다"</strong> — 공동 설계(co-design)를 사업 착수의 요건으로</p>
+    </div>
+  </div>
+
+  <!-- 23: 광명형 상설 거버넌스 -->
+  <div class="slide slide-warm" data-index="22">
+    <h2>광명형 민관 <span class="accent">상설 거버넌스</span></h2>
+    <p class="lead">일회성 위원회가 아닌, 설계 권한을 나누는 상시 운영 체계</p>
+    <div class="content-grid cols-2">
+      <div class="card">
+        <div class="icon">🏛️</div>
+        <h3>거버넌스 구조</h3>
+        <p>
+        <strong style="color:var(--blue)">대전환 추진위원회</strong> — 시장 직속, 민관 공동 의장, 민간 위원 과반·청년 30% 이상<br>
+        <strong style="color:var(--green)">공동설계단(Co-design Lab)</strong> — 사업별 민관 TF, 기획서 초안부터 참여<br>
+        <strong style="color:var(--orange)">기술·윤리 자문단</strong> — 대학·기업·오픈소스 커뮤니티<br>
+        <strong style="color:var(--highlight)">AI 캠퍼스·혁신센터</strong> — 실행 허브
+        </p>
+      </div>
+      <div class="card">
+        <div class="icon">🔄</div>
+        <h3>운영 사이클 — 정책도 오픈소스처럼</h3>
+        <p>
+        <strong style="color:var(--blue)">발굴</strong> — 시민·공무원이 문제를 공개 이슈로 등록<br>
+        <strong style="color:var(--green)">공동설계</strong> — 사업계획을 공개 저장소에서 함께 작성·수정 제안<br>
+        <strong style="color:var(--orange)">개발·실행</strong> — 청년·SSE 기업·공무원 혼성팀<br>
+        <strong style="color:var(--highlight)">공개 평가</strong> — 분기별 중간 성과 공개, 성과 없으면 일몰
+        </p>
+      </div>
+    </div>
+    <div class="highlight-box">
+      <p>🔓 <strong>"오픈소스는 관리될 때 기술이 되고, 공유될 때 복지가 됩니다."</strong> 정책도 마찬가지입니다 — 공개된 설계만이 신뢰를 만듭니다</p>
+    </div>
+  </div>
+
+  <!-- 24: 우수 조직 발굴 -->
+  <div class="slide slide-deep" data-index="23">
+    <h2>광명의 <span class="accent">우수 조직을 발굴</span>해 함께 갑니다</h2>
+    <p class="lead">공모로 '모집'하기 전에, 이미 실적을 가진 조직을 '발굴'해 설계 단계에 초대합니다 — 자산 기반 지역개발(ABCD) 접근</p>
+    <div class="content-grid cols-3">
+      <div class="card"><div class="icon">🤝</div><h3>사회연대경제 조직</h3><p>광명시사회적경제센터 네트워크의 사회적기업·협동조합·마을기업·예비사회적기업 — 이미 AI 에이전트를 쓰는 현장 사례 포함</p></div>
+      <div class="card"><div class="icon">🏛️</div><h3>14개 앵커 기관</h3><p>CWB 협약 기관 — 조달·데이터·현장 과제를 제공하고 K-뉴딜 아카데미 등 일경험의 장으로</p></div>
+      <div class="card"><div class="icon">🎓</div><h3>교육·연구 기관</h3><p>디지털혁신교육센터, 협력 대학, 교육지원청 — 캠퍼스 운영과 성과 연구</p></div>
+      <div class="card"><div class="icon">🧑‍💻</div><h3>청년·개발자 커뮤니티</h3><p>관내 청년 모임, 개발자·오픈소스 커뮤니티 — 멘토와 메인테이너 풀</p></div>
+      <div class="card"><div class="icon">🏭</div><h3>지역 기업</h3><p>관내 중견·중소기업 — 실무 과제 제공, 오픈소스 경력 청년 채용</p></div>
+      <div class="card"><div class="icon">🗺️</div><h3>공개 자산 지도</h3><p>조직별 역량·실적(코드·제품·현장 성과)을 공개 지도로 만들고, 사업 설계 시 먼저 매칭</p></div>
+    </div>
+    <div class="highlight-box">
+      <p>🔎 발굴 기준: <strong style="color:var(--green)">말이 아닌 실적</strong> — 공개된 산출물, 실제 사용자, 지역 문제 해결 경험. 홍보 역량보다 현장 역량을 봅니다</p>
+    </div>
+  </div>
+
+  <!-- 25: AI 스킬 패키지 -->
+  <div class="slide slide-accent" data-index="24">
     <h2>AI 스킬 패키지가 <span class="accent">모든 것</span>을 바꿉니다</h2>
     <p class="lead">5인 사회적기업이 50인 조직처럼 운영됩니다 — 지금, 이 순간</p>
     <div class="disruption">
@@ -365,8 +931,36 @@
     </div>
   </div>
 
-  <!-- 3: CWB + Open Source -->
-  <div class="slide slide-accent" data-index="6">
+  <!-- 26: AI 에이전트 스킬 아키텍처 -->
+  <div class="slide slide-dark" data-index="25">
+    <h2><span class="accent">AI 에이전트 스킬</span> 아키텍처</h2>
+    <p class="lead">레고처럼 조합하는 AI 스킬 — 사회적기업의 디지털 참모</p>
+    <div class="content-grid cols-4">
+      <div class="card">
+        <div class="icon">🔧</div>
+        <h3>모듈형 스킬</h3>
+        <p>회계·보조금·상담 등 업무별 독립 개발·배포</p>
+      </div>
+      <div class="card">
+        <div class="icon">🔓</div>
+        <h3>오픈소스 공개</h3>
+        <p>전 지자체 활용 가능, 광명이 표준 정의</p>
+      </div>
+      <div class="card">
+        <div class="icon">🌐</div>
+        <h3>광명 맞춤</h3>
+        <p>조례·지역화폐·앵커 기관에 최적화</p>
+      </div>
+      <div class="card">
+        <div class="icon">🔄</div>
+        <h3>자동 업그레이드</h3>
+        <p>한 번 업데이트로 전체 즉시 적용</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 27: CWB × 오픈소스 -->
+  <div class="slide slide-warm" data-index="26">
     <h2>지역공동체 자산화(<span class="accent">CWB</span>) × 오픈소스</h2>
     <p class="lead">14개 앵커 기관 CWB 협약 체결 — 오픈소스가 디지털 실현 수단</p>
     <div class="content-grid cols-3">
@@ -391,8 +985,8 @@
     </div>
   </div>
 
-  <!-- 4: Double Circulation -->
-  <div class="slide slide-dark" data-index="7">
+  <!-- 28: 이중 순환 -->
+  <div class="slide slide-deep" data-index="27">
     <h2>이중 순환(<span class="accent">Double Circulation</span>)</h2>
     <p class="lead">코드는 글로벌로, 수익은 지역으로</p>
     <div class="diagram">
@@ -428,36 +1022,8 @@
     </div>
   </div>
 
-  <!-- 5: AI Agent Skills -->
-  <div class="slide slide-warm" data-index="8">
-    <h2><span class="accent">AI 에이전트 스킬</span> 아키텍처</h2>
-    <p class="lead">레고처럼 조합하는 AI 스킬 — 사회적기업의 디지털 참모</p>
-    <div class="content-grid cols-4">
-      <div class="card">
-        <div class="icon">🔧</div>
-        <h3>모듈형 스킬</h3>
-        <p>회계·보조금·상담 등 업무별 독립 개발·배포</p>
-      </div>
-      <div class="card">
-        <div class="icon">🔓</div>
-        <h3>오픈소스 공개</h3>
-        <p>전 지자체 활용 가능, 광명이 표준 정의</p>
-      </div>
-      <div class="card">
-        <div class="icon">🌐</div>
-        <h3>광명 맞춤</h3>
-        <p>조례·지역화폐·앵커 기관에 최적화</p>
-      </div>
-      <div class="card">
-        <div class="icon">🔄</div>
-        <h3>자동 업그레이드</h3>
-        <p>한 번 업데이트로 전체 즉시 적용</p>
-      </div>
-    </div>
-  </div>
-
-  <!-- 6: AI Docent -->
-  <div class="slide slide-deep" data-index="9">
+  <!-- 29: AI 도슨트 -->
+  <div class="slide slide-accent" data-index="28">
     <h2><span class="accent">AI 도슨트</span>: 시민 디지털 길잡이</h2>
     <p class="lead">마을을 사랑하는 시민이라면 누구나 AI 도슨트가 될 수 있습니다</p>
     <div class="content-grid cols-3">
@@ -482,92 +1048,8 @@
     </div>
   </div>
 
-  <!-- 6.5: 다세대 전략 — 도슨트 × 청년 개발자 -->
-  <div class="slide slide-warm" data-index="10">
-    <h2><span class="accent">다세대 전략</span>: 도슨트와 청년의 역할 분업</h2>
-    <p class="lead">가르치는 은퇴 세대, 만드는 청년 세대 — 서로가 서로를 필요로 하는 구조</p>
-    <div class="content-grid cols-2">
-      <div class="card">
-        <div class="icon">🧓</div>
-        <h3>AI 도슨트 — 확산 담당</h3>
-        <p>
-        은퇴자·경력단절 여성이 AI 활용법을 배워 <strong style="color:var(--blue)">이웃에게 전파</strong><br>
-        · 인생 경험 + AI 리터러시 = 신뢰받는 전달자<br>
-        · 청년이 만든 오픈소스 도구를 현장에서 검증·개선 요청
-        </p>
-      </div>
-      <div class="card">
-        <div class="icon">🧑‍💻</div>
-        <h3>청년 개발자 — 제작 담당</h3>
-        <p>
-        도슨트가 쓰기 쉬운 <strong style="color:var(--green)">오픈소스 프로젝트를 발굴·개발·유지보수</strong><br>
-        · 소비자가 아닌 시민 생산자로 전환<br>
-        · 실사용 피드백(도슨트) ↔ 즉시 반영(청년) 순환 구조
-        </p>
-      </div>
-    </div>
-    <div class="highlight-box">
-      <p>🔗 도슨트 없이는 청년의 코드가 확산되지 못하고, 청년 없이는 도슨트가 쓸 도구가 없습니다 — <strong style="color:var(--green)">서로가 서로의 존재 이유</strong></p>
-    </div>
-  </div>
-
-  <!-- 6.6: 왜 청년 참여인가 — 사회적 의제 -->
-  <div class="slide slide-deep" data-index="11">
-    <h2>왜 <span class="accent">청년 참여</span>가 지역 정책의 핵심인가</h2>
-    <p class="lead">기회박탈감은 고립과 극단화로, 사회연대경제 참여는 시민성 회복으로 이어집니다</p>
-    <div class="content-grid cols-2">
-      <div class="card">
-        <div class="icon">⚠️</div>
-        <h3>방치했을 때의 위험</h3>
-        <p>
-        기회에서 소외된 청년의 <strong style="color:var(--highlight)">상실감</strong>은 온라인 극단주의 콘텐츠가 파고드는 자리가 됩니다<br>
-        · 개인의 좌절이 아닌 <strong>사회 전체의 잠재 위험 요인</strong><br>
-        · 방치는 청년 문제와 사회 갈등을 동시에 키움
-        </p>
-      </div>
-      <div class="card">
-        <div class="icon">🌱</div>
-        <h3>사회연대경제가 주는 대안</h3>
-        <p>
-        오픈소스 개발·CWB 순환·지역 문제 해결에 <strong style="color:var(--green)">직접 기여하는 경험</strong><br>
-        · "쓸모없다"는 상실감 → "내가 만들었다"는 효능감<br>
-        · 동료 시민과의 협업이 고립을 대체
-        </p>
-      </div>
-    </div>
-    <div class="highlight-box">
-      <p>🔑 청년 실업 대책이자 포용적 AI 사회 전략이자, <strong style="color:var(--green)">건강한 민주시민 형성 정책</strong> — 광명이 하나로 풉니다</p>
-    </div>
-  </div>
-
-  <!-- 7: 작은도서관 -->
-  <div class="slide slide-accent" data-index="12">
-    <h2><span class="accent">45개 작은도서관</span> → 디지털 커먼즈</h2>
-    <p class="lead">지식의 저장소에서, 시민이 공공 서비스를 만드는 협력 거점으로</p>
-    <div class="content-grid cols-3">
-      <div class="card">
-        <div class="icon">📡</div>
-        <h3>AI 리터러시 거점</h3>
-        <p>프롬프트 설계·AI 검증 실습 현장</p>
-      </div>
-      <div class="card">
-        <div class="icon">🛡️</div>
-        <h3>청년 디지털 쉘터</h3>
-        <p>오픈소스로 역량을 쌓는 안전한 공간</p>
-      </div>
-      <div class="card">
-        <div class="icon">🧪</div>
-        <h3>마을 실험소</h3>
-        <p>지역 문제 발견 → MVP 즉시 실험</p>
-      </div>
-    </div>
-    <div class="highlight-box">
-      <p>🌱 오픈소스는 청년을 소비자에서 <strong style="color:var(--green)">시민 생산자</strong>로 전환시키는 가장 효과적인 경로</p>
-    </div>
-  </div>
-
-  <!-- 8: Use Cases -->
-  <div class="slide slide-warm" data-index="13">
+  <!-- 30: 핵심 적용 -->
+  <div class="slide slide-dark" data-index="29">
     <h2>광명시 <span class="accent">핵심 적용</span></h2>
     <p class="lead">시민이 즉시 체감하는 변화</p>
     <div class="content-grid cols-2">
@@ -594,39 +1076,8 @@
     </div>
   </div>
 
-  <!-- 10: Governance -->
-  <div class="slide slide-accent" data-index="14">
-    <h2>민관 <span class="accent">상설 거버넌스</span></h2>
-    <p class="lead">일회성 사업이 아닌, 상시 운영 체계</p>
-    <div class="content-grid cols-2">
-      <div class="card">
-        <div class="icon">🏛️</div>
-        <h3>거버넌스 구조</h3>
-        <p>
-        <strong style="color:var(--blue)">추진위원회</strong> — 시장 직속, 민관 공동 의장<br>
-        <strong style="color:var(--green)">기술자문단</strong> — 대학·기업·커뮤니티<br>
-        <strong style="color:var(--orange)">시민참여단</strong> — 도슨트·청년·사회적기업<br>
-        <strong style="color:var(--highlight)">혁신센터</strong> — 실행 허브
-        </p>
-      </div>
-      <div class="card">
-        <div class="icon">🔄</div>
-        <h3>운영 사이클</h3>
-        <p>
-        <strong style="color:var(--blue)">발굴</strong> — 시민이 문제 제안<br>
-        <strong style="color:var(--green)">설계</strong> — 오픈소스 프로토타이핑<br>
-        <strong style="color:var(--orange)">개발</strong> — GitHub 공개 협업<br>
-        <strong style="color:var(--highlight)">배포</strong> — 작은도서관·혁신센터 적용
-        </p>
-      </div>
-    </div>
-    <div class="highlight-box">
-      <p>🔓 <strong>"오픈소스는 관리될 때 기술이 되고, 공유될 때 복지가 됩니다."</strong></p>
-    </div>
-  </div>
-
-  <!-- 11: UN Global AI Hub -->
-  <div class="slide slide-deep" data-index="15">
+  <!-- 31: 글로벌 AI 허브 -->
+  <div class="slide slide-warm" data-index="30">
     <h2><span class="accent">글로벌 AI 허브</span>와 광명</h2>
     <p class="lead">UN 9개 기구 + 5개 다자개발은행, 총 14개 국제기구 한국 유치 합의 — 광명이 실증 파트너가 됩니다</p>
     <div class="stat-row">
@@ -673,8 +1124,8 @@
     </div>
   </div>
 
-  <!-- 12.5: Global AI Hub readiness -->
-  <div class="slide slide-accent" data-index="16">
+  <!-- 32: 경쟁 도시 속 승부수 -->
+  <div class="slide slide-deep" data-index="31">
     <h2><span class="accent">경쟁 도시</span> 속 광명의 승부수</h2>
     <p class="lead">전국 지자체가 글로벌 AI 허브 유치에 뛰어든 지금 — 인프라가 아닌 실증 콘텐츠와 사람으로 승부합니다</p>
     <div class="stat-row">
@@ -718,72 +1169,54 @@
     </div>
   </div>
 
-  <!-- 13: Roadmap -->
-  <div class="slide slide-dark" data-index="17">
+  <!-- 33: 실행 로드맵 -->
+  <div class="slide slide-accent" data-index="32">
     <h2>실행 <span class="accent">로드맵</span></h2>
-    <p class="lead">이미 시작된 기반 위에, 3단계로 쌓아올립니다</p>
+    <p class="lead">설계를 먼저 바로잡고, 국가 정책 일정에 맞춰 단계적으로 쌓아올립니다</p>
     <div class="timeline">
       <div class="timeline-item">
-        <div class="phase">1단계 · 2026 하반기</div>
-        <h3>🚀 기반 구축</h3>
-        <p>혁신센터 개소(5월) · 추진위 구성 · AI 도슨트 50명 · Decidim 파일럿 · 작은도서관 3곳 전환</p>
+        <div class="phase">0단계 · 2026.12 ~ 2027.2 · 설계</div>
+        <h3>🧭 통합 설계</h3>
+        <p>AI 광명 추진계획·AI기본사회추진단에 통합 미션 반영 · 공동설계단 구성 · 우수 조직 발굴 · 관내 기관과 K-뉴딜 아카데미 공동 참여 검토(2027년 참여기업 모집 1.8 마감)</p>
       </div>
       <div class="timeline-item">
-        <div class="phase">2단계 · 2027</div>
-        <h3>📈 본격 확산</h3>
-        <p>AI 스킬 오픈소스 공개 · 사회적기업 3개 인큐베이팅 · 도슨트 200명 · 작은도서관 15곳</p>
+        <div class="phase">1단계 · 2027 상반기 · 기반</div>
+        <h3>🚀 AI 캠퍼스 개설</h3>
+        <p>사회연대경제기본법 시행에 맞춘 조례 정비 · 부서별 AI 챔피언 지정 · 청년 오픈소스 1기 · 도슨트 50명 · 작은도서관 3곳</p>
       </div>
       <div class="timeline-item">
-        <div class="phase">3단계 · 2028~</div>
+        <div class="phase">2단계 · 2027 하반기 · 확산</div>
+        <h3>📈 시민 프로젝트 공개</h3>
+        <p>공개 프로젝트 10개 실사용 · 청년 AI 첫 일자리·SSE 기업 연계 · AI 스킬 오픈소스 공개 · 도슨트 200명 · 작은도서관 15곳</p>
+      </div>
+      <div class="timeline-item">
+        <div class="phase">3단계 · 2028~ · 글로벌</div>
         <h3>🌱 글로벌 모델</h3>
-        <p>글로벌 AI 허브 파트너 · 경기도 확산 · 국제 포럼 개최 · 45곳 전체 전환</p>
+        <p>업스트림 기여·국제 공동 개발 · 글로벌 AI 허브 파트너 · 경기도·전국 확산 · 45곳 전체 전환</p>
       </div>
     </div>
   </div>
 
-  <!-- 12: Impact -->
-  <div class="slide slide-warm" data-index="18">
-    <h2>기대 <span class="accent">효과</span></h2>
-    <p class="lead">행정 효율 · 시민 역량 · 지역 경제 · 글로벌 위상</p>
+  <!-- 34: 성과 지표 -->
+  <div class="slide slide-dark" data-index="33">
+    <h2>성과는 <span class="accent">참여 인원이 아니라 결과</span>로 잽니다</h2>
+    <p class="lead">청년 · 행정 · 지역 경제 · 거버넌스 — 모든 지표는 공개 대시보드로 분기마다 공개</p>
     <div class="stat-row">
-      <div class="stat">
-        <div class="number green">20-30%</div>
-        <div class="label">IT 예산 절감</div>
-      </div>
-      <div class="stat">
-        <div class="number blue">24/7</div>
-        <div class="label">AI 시민 서비스</div>
-      </div>
-      <div class="stat">
-        <div class="number orange">200+</div>
-        <div class="label">AI 도슨트 양성</div>
-      </div>
-      <div class="stat">
-        <div class="number pink">전국 1호</div>
-        <div class="label">오픈소스 거버넌스</div>
-      </div>
+      <div class="stat"><div class="number green">100+</div><div class="label">오픈소스 기여 청년<br>(머지된 PR 보유)</div></div>
+      <div class="stat"><div class="number blue">부서당 1+</div><div class="label">AI 챔피언 공무원<br>(행안부 인증 연계)</div></div>
+      <div class="stat"><div class="number orange">10+</div><div class="label">실사용 중인<br>시민 프로젝트</div></div>
+      <div class="stat"><div class="number pink">100%</div><div class="label">공동 설계를 거친<br>신규 청년·교육 사업</div></div>
     </div>
     <div class="content-grid cols-3">
-      <div class="card">
-        <div class="icon">💰</div>
-        <h3>지역 경제 순환</h3>
-        <p>지역화폐 지급 · 사회적기업 일자리 · CWB 자산 축적</p>
-      </div>
-      <div class="card">
-        <div class="icon">👥</div>
-        <h3>시민 역량 강화</h3>
-        <p>수혜자가 아닌 시민 생산자로 성장</p>
-      </div>
-      <div class="card">
-        <div class="icon">🌐</div>
-        <h3>글로벌 영향력</h3>
-        <p>UN·OECD 디지털 공공재 아시아 허브</p>
-      </div>
+      <div class="card"><div class="icon">🧑‍💻</div><h3>청년</h3><p>취·창업·SSE 고용 연계율 · 글로벌 프로젝트 기여자 수 · 메인테이너 수</p></div>
+      <div class="card"><div class="icon">🏛️</div><h3>행정·지역경제</h3><p>재설계된 업무 수 · IT 예산 절감 · 지역 내 순환된 운영·유지보수 계약</p></div>
+      <div class="card"><div class="icon">🧭</div><h3>거버넌스</h3><p>민간 설계 참여 비율 · 일몰·전환된 기능 위주 교육 사업 수 · 공개된 회의·예산</p></div>
     </div>
+    <p class="footnote">※ 목표 수치는 2027년 말 기준 제안값이며, 공동설계단에서 확정합니다.</p>
   </div>
 
-  <!-- 15: Budget — BlackRock model for social finance -->
-  <div class="slide slide-accent" data-index="19">
+  <!-- 35: 재원 -->
+  <div class="slide slide-warm" data-index="34">
     <h2>재원: <span class="accent">블랙록 모델</span>을 사회적금융으로</h2>
     <p class="lead">정부가 블랙록 MOU로 글로벌 자본을 이끌었듯,</p>
     <p class="lead">사회연대기금, 임팩트 투자와 협업해 성장 동력을 만듭니다.</p>
@@ -816,27 +1249,30 @@
     </div>
   </div>
 
-  <!-- 16: CTA -->
-  <div class="slide slide-cta" data-index="20">
-    <h2>광명시가 <span class="accent">표준</span>을 만듭니다</h2>
+  <!-- 36: 맺음말 -->
+  <div class="slide slide-cta" data-index="35">
+    <h2>힘은 소에게, 달리기는 말에게 — <span class="accent">광명은 능군(能群)</span>의 도시로</h2>
     <div class="diagram">
+      <div class="diagram-node citizen">🧑‍💻 청년</div>
+      <div class="diagram-arrow">+</div>
       <div class="diagram-node os">🔓 오픈소스</div>
       <div class="diagram-arrow">+</div>
-      <div class="diagram-node ai">🧠 AI 에이전트</div>
-      <div class="diagram-arrow">+</div>
       <div class="diagram-node cwb">💰 CWB</div>
+      <div class="diagram-arrow">+</div>
+      <div class="diagram-node city">🤝 공동설계</div>
       <div class="diagram-arrow">=</div>
-      <div class="diagram-node citizen">🏛️ 광명 모델</div>
+      <div class="diagram-node se">🏛️ 광명 모델</div>
     </div>
     <p class="quote">
-      243개 지자체 중 <strong style="color:var(--green)">롤모델</strong>이 됩니다<br>
-      글로벌 AI 허브의 <strong style="color:var(--blue)">파트너 도시</strong>가 됩니다<br><br>
-      <span style="font-size:22px;opacity:0.5;">사회적경제혁신센터 개소 · 2026년 5월 — 지금이 시작할 때</span>
+      청년에게는 <strong style="color:var(--green)">사라진 첫 사다리</strong>를 다시 놓고<br>
+      공무원에게는 <strong style="color:var(--blue)">AI를 부리는 일의 방식</strong>을 제도로 심고<br>
+      시민에게는 <strong style="color:var(--yellow)">설계의 자리</strong>를 돌려드립니다<br><br>
+      <span style="font-size:22px;opacity:0.6;">제안: AI 광명 추진계획(2026~2028)에 '대전환 통합 미션'과 공동설계 원칙을 반영해 주십시오</span>
     </p>
   </div>
 
-  <!-- 15: 추가 제언 — Cave Arts Festival -->
-  <div class="slide slide-deep" data-index="21">
+  <!-- 37: 추가 제언: 광명동굴 -->
+  <div class="slide slide-deep" data-index="36">
     <h2>추가 제언: <span class="accent">광명동굴</span> × 업사이클 아트 페스티벌</h2>
     <p class="lead">에딘버러 프린지처럼 — 예술가가 직접 기획하고, 광명동굴이 무대가 됩니다</p>
     <div class="content-grid cols-2">
@@ -866,6 +1302,30 @@
     </div>
   </div>
 
+  <!-- 38: 근거 자료 -->
+  <div class="slide slide-accent" data-index="37">
+    <h2><span class="accent">근거 자료</span></h2>
+    <p class="lead">본 자료의 통계·정책 정보 출처 (2026년 12월 14일 확인)</p>
+    <ul class="src-list">
+      <li>국가데이터처, 「2026년 10월 고용동향」(2026.11.11) — <a href="https://www.korea.kr/briefing/policyBriefingView.do?newsId=156788701">정책브리핑</a></li>
+      <li>뉴스토마토, 청년 고용률 코로나 이후 최저치(2026.11.11) — <a href="https://www.newstomato.com/ReadNews.aspx?no=1320128">기사</a></li>
+      <li>한국은행, BOK 이슈노트 「청년고용 위축, AI 탓인가?」 — <a href="https://nocutnews.co.kr/news/6564134">노컷뉴스</a>, <a href="https://etoday.co.kr/news/view/2615429">이투데이</a>, <a href="https://biz.sbs.co.kr/amp/article/20000329179">SBS Biz</a></li>
+      <li>Anthropic 노동시장 보고서 인용 기사(서울신문, 2026.3.17) — <a href="https://m.seoul.co.kr/news/2026/03/17/20260317029002">기사</a></li>
+      <li>과기정통부 '모두의 AI' — <a href="https://www.newsis.com/view/NISX20260529_0003649735">뉴시스</a>, <a href="https://m.seoul.co.kr/news/2026/07/16/20260716500100">서울신문</a></li>
+      <li>행안부 「AI 민주정부」 보도자료(2026.8.25) — <a href="https://www.kdca.go.kr/bbs/kdca/42/309220/download.do">원문</a></li>
+      <li>행안부 AI 챔피언 2만 명 양성 — <a href="https://www.fnnews.com/news/202509232004444014">파이낸셜뉴스</a>, <a href="https://nocutnews.co.kr/news/6574723">노컷뉴스</a></li>
+      <li>AI 정부 실험실·공공 GitLab — <a href="https://zdnet.co.kr/view?no=20260908140127">지디넷</a></li>
+      <li>강남구 AI챔피언 블루 배출 — <a href="https://www.gangnam.go.kr/board/B_000031/1075349/view.do?mid=ID01_0">강남구</a></li>
+      <li>고용노동부 2027 청년 일자리 3.3조 — <a href="https://moel.go.kr/news/enews/report/enewsView.do?news_seq=20024">고용노동부</a></li>
+      <li>K-뉴딜 아카데미 2027 확대(4,895억·5만 명) — <a href="https://supple.kr/news/cmx76dq4ewimoqv7iy6pn1rzr">기사</a>; 청년 AI 첫 일자리 경력 지원 — <a href="https://newsseoul.co.kr/news/view/1065583215213139">기사</a></li>
+      <li>사회연대경제기본법 국회 통과(2026.8.20) — <a href="https://eiec.kdi.re.kr/policy/materialView.do?num=285618">KDI 경제정보센터</a></li>
+      <li>오픈소스 컨트리뷰션 아카데미(과기정통부·NIPA) — <a href="https://www.oss.kr/pages/attachment/560/download">OSS.KR</a></li>
+      <li>광명시 2027 본예산 시정연설 — <a href="https://www.inews24.com/view/2027639">아이뉴스24</a>; AI 광명 추진계획 — <a href="https://smartcity.go.kr/?p=49203">스마트시티</a></li>
+      <li>광명시사회적경제센터 — <a href="https://www.mt.co.kr/policy/2026/08/02/2026073115251763887">머니투데이</a></li>
+      <li>『순자』 왕제편; Arnstein, S. (1969) A Ladder of Citizen Participation; Ansell &amp; Gash (2008) Collaborative Governance in Theory and Practice, JPART; Ostrom, E. (1990) Governing the Commons, (1996) Crossing the Great Divide</li>
+    </ul>
+  </div>
+
 </div>
 
 <div class="nav">
@@ -873,7 +1333,7 @@
   <button type="button" onclick="next()" aria-label="다음">›</button>
 </div>
 <div class="progress" id="progress"></div>
-<div class="slide-counter" id="counter">1 / 22</div>
+<div class="slide-counter" id="counter">1 / 38</div>
 
 <script>
   const slides = document.querySelectorAll('.slide');
