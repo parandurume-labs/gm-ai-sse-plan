@@ -4,7 +4,7 @@
 
 - 버전: 2026년 12월 개정판 (v2)
 - 대상: 광명시 (AI기본사회추진단, 'AI 광명 추진계획(2026~2028)' 수립 부서, 청년·교육·사회연대경제·정보화 관련 부서), 광명시의회, 관내 민관 협력 주체
-- 제안자: 이인희 (광명시 일자리위원회 위원 · Microsoft MVP(Microsoft Foundry) · 파란두루미주식회사 대표이사) — 약력은 [README](../README.md#제안자) 참조
+- 제안자: 이인희 (광명시 일자리위원회 위원(청년분과) · Microsoft MVP(Microsoft Foundry) · 파란두루미주식회사 대표이사) — 약력은 [README](../README.md#제안자) 참조
 - 발표 자료: [index.html](../index.html) (브라우저에서 열고 방향키로 넘김, Ctrl/Cmd+P로 PDF 저장)
 
 ---
