@@ -4,9 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>역불약우 주불약마(力不若牛 走不若馬) — AI를 부리는 도시 광명: 청년·교육·사회연대경제 대전환 정책 제안</title>
+<!-- 글꼴은 화면 표시를 막지 않도록 비동기로 불러옴 -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&amp;family=Noto+Serif+KR:wght@400;700&amp;display=swap" media="print" onload="this.media='all'">
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Noto+Serif+KR:wght@400;700&display=swap');
-
   :root {
     --primary: #1a1a2e;
     --accent: #0f3460;
@@ -39,11 +41,12 @@
     display: flex; flex-direction: column; justify-content: center; align-items: center;
     padding: 40px 72px;
     opacity: 0; transform: translateX(60px);
-    transition: opacity 0.5s ease, transform 0.5s ease;
+    visibility: hidden;
+    transition: opacity 0.5s ease, transform 0.5s ease, visibility 0s linear 0.5s;
     pointer-events: none; overflow-y: auto;
     gap: 20px;
   }
-  .slide.active { opacity: 1; transform: translateX(0); pointer-events: auto; }
+  .slide.active { opacity: 1; transform: translateX(0); pointer-events: auto; visibility: visible; transition-delay: 0s; }
 
   .slide-cover {
     background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
@@ -192,7 +195,7 @@
     .deck { position: static; width: auto; height: auto; }
     .slide {
       position: relative; inset: auto;
-      opacity: 1 !important; transform: none !important; pointer-events: auto;
+      opacity: 1 !important; visibility: visible !important; transform: none !important; pointer-events: auto;
       width: 1280px; height: 720px;
       page-break-after: always; break-after: page;
       overflow: hidden;
@@ -272,6 +275,18 @@
     .rung .lv { min-width: 0; }
     .src-list { columns: 1; font-size: 12px; }
   }
+  /* 휴대폰·태블릿: 현재 슬라이드만 렌더링해 메모리 부족으로 페이지가 종료되는 것을 방지 */
+  @media screen and (max-width: 768px), screen and (pointer: coarse) {
+    body, .deck { height: 100dvh; }
+    .slide { display: none; transform: none; transition: none; }
+    .slide.active { display: flex; animation: slide-in 0.3s ease; }
+    .nav button { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(0,0,0,0.6); }
+  }
+  /* 화면보다 긴 슬라이드의 윗부분이 잘리지 않도록 */
+  @media screen and (max-width: 768px) {
+    .slide, .slide-cover, .slide-cta { justify-content: safe center; padding-bottom: 80px; }
+  }
+  @keyframes slide-in { from { opacity: 0; } to { opacity: 1; } }
 </style>
 </head>
 <body>
